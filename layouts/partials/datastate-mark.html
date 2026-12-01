@@ -1,0 +1,7 @@
+{{/* A mark on the time scale 2010–2030 for a data state: span = [start, end] in decimal years (judaicalink-data 0054). */}}
+{{ with .span }}
+{{ $a := index . 0 }}{{ $b := index . 1 }}
+{{ $lo := cond (lt $a 2010.0) 2010.0 $a }}{{ $hi := cond (gt $b 2030.0) 2030.0 $b }}
+{{ $left := mul (div (sub $lo 2010.0) 20.0) 100.0 }}{{ $width := mul (div (sub $hi $lo) 20.0) 100.0 }}
+<div class="jl-ds-track" title="{{ replace $.label "/" " – " }}"><span class="jl-ds-mark {{ $.cls }}{{ if lt $width 0.6 }} jl-ds-dot{{ end }}{{ if lt $a 2010.0 }} jl-ds-before{{ end }}" style="left:{{ printf "%.2f" $left }}%;width:{{ printf "%.2f" $width }}%"></span></div>
+{{ end }}

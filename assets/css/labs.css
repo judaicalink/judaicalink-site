@@ -638,3 +638,25 @@ a.news-image:hover img { transform: scale(1.03); }
 .dataset-cloud-legend b.dc-dots { height: 0; border-top: 3px dotted #5a6672; background: none; }
 .dataset-cloud figcaption { font-size: .86rem; color: #4a5562; }
 
+
+/* data state on the dataset pages: a time scale 2010–2030 (judaicalink-data 0054) */
+.jl-ds { width: 100%; font-size: .85rem; border-collapse: collapse; }
+.jl-ds th, .jl-ds td { padding: .15rem .4rem .15rem 0; vertical-align: middle; }
+.jl-ds td:first-child { word-break: break-word; }
+.jl-ds td:nth-child(2) { white-space: nowrap; color: #6c757d; }
+.jl-ds th:nth-child(3), .jl-ds td:nth-child(3) { width: 55%; min-width: 9rem; padding-right: .3rem; }
+.jl-ds-axis { position: relative; height: 1.2rem; font-weight: normal; color: #6c757d; font-size: .75rem; }
+.jl-ds-axis span { position: absolute; bottom: 0; transform: translateX(-50%); }
+.jl-ds-track { position: relative; height: .9rem;
+  background: repeating-linear-gradient(to right, #dee2e6 0 1px, transparent 1px 25%), linear-gradient(#dee2e6, #dee2e6) 0 50% / 100% 1px no-repeat;
+  border-right: 1px solid #dee2e6; }
+.jl-ds-mark { position: absolute; top: .2rem; height: .5rem; min-width: .5rem; border-radius: .25rem; }
+.jl-ds-dot { width: .5rem !important; margin-left: -.25rem; border-radius: 50%; }
+.jl-ds-before { border-top-left-radius: 0; border-bottom-left-radius: 0; border-left: 2px dashed #fff; }
+.jl-ds-mark-ext { background: #6c757d; }
+.jl-ds-mark-ds { background: #007bff; }
+.jl-ds-mark-self { background: #343a40; }
+.jl-ds-group td { padding-top: .5rem; font-weight: bold; border-bottom: 1px solid #adb5bd; }
+.jl-ds-self td { font-weight: bold; }
+.jl-ds-axis span:first-child { transform: none; }
+.jl-ds-axis span:last-child { transform: translateX(-100%); }

@@ -53,7 +53,7 @@
 		  </td></tr>
 		  {{ end }}
 		  {{ with $p.stable }}{{ with $states }}{{ with index . $p.stable }}{{ with .state }}
-		  <tr><th>Data state:</th><td>{{ replace . "/" " – " }}<br><small>The dates of the sources the stable version rests on (export, dump, crawl, requests to an API).</small></td></tr>
+		  <tr><th>Data state:</th><td>{{ $p := split . "/" }}{{ if eq (len $p) 2 }}{{ $a := substr (index $p 0) 0 4 }}{{ $b := substr (index $p 1) 0 4 }}{{ if eq $a $b }}{{ $a }}{{ else }}{{ $a }} – {{ $b }}{{ end }}{{ else }}{{ . }}{{ end }}<br><small>The dates of the sources the stable version rests on (export, dump, crawl, requests to an API).</small></td></tr>
 		  {{ end }}{{ end }}{{ end }}{{ end }}
 		  {{ with $p.website }}
 		  <tr><th>Source:</th><td><a href="{{ . }}">{{ . }}</a></td></tr>
@@ -111,14 +111,22 @@
 		    {{ with $v.description }}<p class="mt-2">{{ . | markdownify }}</p>{{ end }}
 		    {{ $st := dict }}{{ with $states }}{{ with index . $v.version }}{{ $st = . }}{{ end }}{{ end }}
 		    {{ with $st.state }}<p class="mb-1"><b>Data state:</b> {{ replace . "/" " – " }}</p>{{ end }}
+		    {{ range $st.notes }}<p class="mb-1 small">{{ if eq .use "iris" }}Reads version {{ .version }} of this dataset to keep its IRIs.{{ else }}Made from version {{ .version }} of this dataset; it rests on what that version rests on.{{ end }}</p>{{ end }}
 		    {{ with $st.bases }}
+		    {{ $ext := where . "input" "!=" nil }}{{ $ds := where . "dataset" "!=" nil }}
 		    <details class="mb-2"><summary>Rests on ({{ len . }})</summary>
-		    <ul class="small mb-0">
-		      {{ range . }}
-		      {{ if .input }}<li>{{ .title }}: {{ replace .date "/" " – " }}</li>
-		      {{ else }}<li><a href="/datasets/{{ .dataset }}/">{{ .title }}</a>, version {{ .version }}{{ with .state }}: {{ replace . "/" " – " }}{{ end }}</li>{{ end }}
-		      {{ end }}
-		    </ul>
+		    <div class="table-responsive"><table class="jl-ds">
+		      <thead><tr><th></th><th>Version</th><th class="jl-ds-axis"><span style="left:0">2010</span><span style="left:25%">2015</span><span style="left:50%">2020</span><span style="left:75%">2025</span><span style="left:100%">2030</span></th></tr></thead>
+		      <tbody>
+		      <tr class="jl-ds-self"><td>This version</td><td>{{ $v.version }}</td><td>{{ partial "datastate-mark.html" (dict "span" $st.span "label" $st.state "cls" "jl-ds-mark-self") }}</td></tr>
+		      {{ with $ext }}<tr class="jl-ds-group"><td colspan="3">External sources</td></tr>
+		      {{ range . }}<tr><td title="{{ .title }}">{{ .input }}</td><td></td><td>{{ partial "datastate-mark.html" (dict "span" .span "label" .date "cls" "jl-ds-mark-ext") }}</td></tr>
+		      {{ end }}{{ end }}
+		      {{ with $ds }}<tr class="jl-ds-group"><td colspan="3">JudaicaLink datasets</td></tr>
+		      {{ range . }}<tr><td><a href="/datasets/{{ .dataset }}/" title="{{ .title }}">{{ .dataset }}</a></td><td>{{ .version }}</td><td>{{ partial "datastate-mark.html" (dict "span" .span "label" .state "cls" "jl-ds-mark-ds") }}</td></tr>
+		      {{ end }}{{ end }}
+		      </tbody>
+		    </table></div>
 		    </details>
 		    {{ end }}
 		    <div class="table-responsive">
