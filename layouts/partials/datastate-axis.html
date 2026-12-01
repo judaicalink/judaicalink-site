@@ -1,0 +1,7 @@
+{{/* The labels of the time scale: 2013, a year between, today. minor: also the years between. */}}
+{{ $sc := partial "datastate-scale.html" . }}{{ $len := sub $sc.hi $sc.lo }}
+{{- range seq 2013 1 $sc.year }}{{ $mid := and (ne . 2013) (ne . $sc.year) (eq (mod (sub . 2013) 5) 0) }}
+{{- if eq . 2013 }}<span style="left:0">2013</span>
+{{- else if eq . $sc.year }}<span style="left:100%">today</span>
+{{- else if $mid }}<span class="jl-ds-minor" style="left:{{ printf "%.2f" (mul (div (sub (float .) $sc.lo) $len) 100.0) }}%">{{ . }}</span>{{ end }}
+{{- end -}}

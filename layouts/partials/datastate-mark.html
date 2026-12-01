@@ -1,7 +1,13 @@
-{{/* A mark on the time scale 2010–2030 for a data state: span = [start, end] in decimal years (judaicalink-data 0054). */}}
-{{ with .span }}
-{{ $a := index . 0 }}{{ $b := index . 1 }}
-{{ $lo := cond (lt $a 2010.0) 2010.0 $a }}{{ $hi := cond (gt $b 2030.0) 2030.0 $b }}
-{{ $left := mul (div (sub $lo 2010.0) 20.0) 100.0 }}{{ $width := mul (div (sub $hi $lo) 20.0) 100.0 }}
-<div class="jl-ds-track" title="{{ replace $.label "/" " – " }}"><span class="jl-ds-mark {{ $.cls }}{{ if lt $width 0.6 }} jl-ds-dot{{ end }}{{ if lt $a 2010.0 }} jl-ds-before{{ end }}" style="left:{{ printf "%.2f" $left }}%;width:{{ printf "%.2f" $width }}%"></span></div>
-{{ end }}
+{{/* A data state on the time scale (partial datastate-scale): span = [start, end] in decimal years (judaicalink-data
+     0054). The range is drawn light, its start as a solid dot; the right edge of the track is today. */}}
+{{ $sc := partial "datastate-scale.html" . }}{{ $lo := $sc.lo }}{{ $len := sub $sc.hi $lo }}
+<div class="jl-ds-track"{{ with $.label }} title="{{ replace . "/" " – " }}"{{ end }}>
+{{- range seq 2018 5 (int $sc.hi) }}<span class="jl-ds-grid" style="left:{{ printf "%.2f" (mul (div (sub (float .) $lo) $len) 100.0) }}%"></span>{{ end -}}
+{{- with .span }}
+{{- $a := index . 0 }}{{ $b := index . 1 }}
+{{- $s := cond (lt $a $lo) $lo $a }}{{ $e := cond (gt $b $sc.hi) $sc.hi $b }}
+{{- $left := mul (div (sub $s $lo) $len) 100.0 }}{{ $width := mul (div (sub $e $s) $len) 100.0 }}
+{{- if ge $width 0.6 }}<span class="jl-ds-range {{ $.cls }}" style="left:{{ printf "%.2f" $left }}%;width:{{ printf "%.2f" $width }}%"></span>{{ end -}}
+<span class="jl-ds-start {{ $.cls }}{{ if lt $a $lo }} jl-ds-before{{ end }}" style="left:{{ printf "%.2f" $left }}%"></span>
+{{- end -}}
+</div>

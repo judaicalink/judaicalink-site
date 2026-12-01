@@ -22,7 +22,7 @@
 	  {{ with $k }}<p><small>{{ .definition }}</small></p>{{ end }}
 	  <div class="table-responsive">
 	  <table class="table table-light table-striped jl-dsl">
-	    <tr><th scope="col" style="width: 35%">Name</th><th scope="col">Summary</th><th scope="col" class="jl-dsl-stable">Stable version<div class="jl-dsl-sub">Data state</div><div class="jl-ds-ends"><span>2010</span><span>2030</span></div></th></tr>
+	    <tr><th scope="col" style="width: 35%">Name</th><th scope="col">Summary</th><th scope="col" class="jl-dsl-stable">Stable version<div class="jl-dsl-sub">Data state</div><div class="jl-ds-ends"><span>2013</span><span>today</span></div></th></tr>
 	    {{ range sort $ps "Title" }}
 	    {{ $st := dict }}{{ $slug := .File.ContentBaseName }}{{ with .Params.stable }}{{ $v := . }}{{ with index site.Data.datastates $slug }}{{ with index . $v }}{{ $st = . }}{{ end }}{{ end }}{{ end }}
 	    <tr>

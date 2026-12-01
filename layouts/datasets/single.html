@@ -53,7 +53,7 @@
 		  </td></tr>
 		  {{ end }}
 		  {{ with $p.stable }}{{ with $states }}{{ with index . $p.stable }}{{ $st := . }}{{ with .state }}
-		  <tr><th>Data state:</th><td><div class="jl-ds-head"><span class="jl-ds-years">{{ partial "datastate-years.html" . }}</span><div class="jl-ds-scale">{{ partial "datastate-mark.html" (dict "span" $st.span "label" . "cls" "jl-ds-mark-ds") }}<div class="jl-ds-ends"><span>2010</span><span>2030</span></div></div></div><small>The dates of the sources the stable version rests on (export, dump, crawl, requests to an API).</small></td></tr>
+		  <tr><th>Data state:</th><td><div class="jl-ds-head"><span class="jl-ds-years">{{ partial "datastate-years.html" . }}</span><div class="jl-ds-scale">{{ partial "datastate-mark.html" (dict "span" $st.span "label" . "cls" "jl-ds-mark-ds") }}<div class="jl-ds-ends"><span>2013</span><span>today</span></div></div></div><small>The dates of the sources the stable version rests on (export, dump, crawl, requests to an API).</small></td></tr>
 		  {{ end }}{{ end }}{{ end }}{{ end }}
 		  {{ with $p.website }}
 		  <tr><th>Source:</th><td><a href="{{ . }}">{{ . }}</a></td></tr>
@@ -116,7 +116,7 @@
 		    {{ $ext := where . "input" "!=" nil }}{{ $ds := where . "dataset" "!=" nil }}
 		    <details class="mb-2"><summary>Rests on ({{ len . }})</summary>
 		    <table class="jl-ds">
-		      <thead><tr><th></th><th class="jl-ds-vcol">Version</th><th class="jl-ds-axis"><span style="left:0">2010</span><span class="jl-ds-minor" style="left:25%">2015</span><span style="left:50%">2020</span><span class="jl-ds-minor" style="left:75%">2025</span><span style="left:100%">2030</span></th></tr></thead>
+		      <thead><tr><th></th><th class="jl-ds-vcol">Version</th><th class="jl-ds-axis">{{ partial "datastate-axis.html" . }}</th></tr></thead>
 		      <tbody>
 		      {{ with $ext }}<tr class="jl-ds-group"><td colspan="3">External sources</td></tr>
 		      {{ range . }}<tr><td title="{{ .title }}">{{ .input }}</td><td class="jl-ds-vcol"></td><td>{{ partial "datastate-mark.html" (dict "span" .span "label" .date "cls" "jl-ds-mark-ext") }}</td></tr>

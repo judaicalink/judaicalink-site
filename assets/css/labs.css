@@ -650,13 +650,14 @@ a.news-image:hover img { transform: scale(1.03); }
 .jl-ds-axis { position: relative; height: 1.2rem; font-weight: normal; color: #6c757d; font-size: .75rem; }
 .jl-ds-axis span { position: absolute; bottom: 0; transform: translateX(-50%); }
 .jl-ds-track { position: relative; height: .9rem;
-  background: repeating-linear-gradient(to right, #dee2e6 0 1px, transparent 1px 25%), linear-gradient(#dee2e6, #dee2e6) 0 50% / 100% 1px no-repeat;
-  border-right: 1px solid #dee2e6; }
-.jl-ds-mark { position: absolute; top: .2rem; height: .5rem; min-width: .5rem; border-radius: .25rem; }
-.jl-ds-dot { width: .5rem !important; margin-left: -.25rem; border-radius: 50%; }
-.jl-ds-before { border-top-left-radius: 0; border-bottom-left-radius: 0; border-left: 2px dashed #fff; }
-.jl-ds-mark-ext { background: #6c757d; }
-.jl-ds-mark-ds { background: #007bff; }
+  background: linear-gradient(#dee2e6, #dee2e6) 0 50% / 100% 1px no-repeat;
+  border-left: 1px solid #dee2e6; border-right: 2px solid #495057; }
+.jl-ds-grid { position: absolute; top: 0; bottom: 0; width: 1px; background: #dee2e6; }
+.jl-ds-range { position: absolute; top: .25rem; height: .4rem; border-radius: .2rem; opacity: .3; }
+.jl-ds-start { position: absolute; top: .15rem; width: .6rem; height: .6rem; margin-left: -.3rem; border-radius: 50%; }
+.jl-ds-before { border-radius: 0 50% 50% 0; margin-left: 0; }
+.jl-ds-mark-ext { background-color: #6c757d; }
+.jl-ds-mark-ds { background-color: #007bff; }
 .jl-ds-group td { padding-top: .5rem; font-weight: bold; border-bottom: 1px solid #adb5bd; }
 .jl-ds-axis span:first-child { transform: none; }
 .jl-ds-axis span:last-child { transform: translateX(-100%); }

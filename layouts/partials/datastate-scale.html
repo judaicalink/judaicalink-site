@@ -1,0 +1,4 @@
+{{/* The time scale of the data states (judaicalink-data 0054): from 2013, when JudaicaLink started, to the day of the
+     build ("today"). Returns {lo, hi, year}. */}}
+{{ $hi := add (float now.Year) (div (float (sub now.YearDay 1)) 366.0) }}
+{{ return (dict "lo" 2013.0 "hi" $hi "year" now.Year) }}
