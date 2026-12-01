@@ -36,9 +36,9 @@ description = "The YIVO articles with exactly one Wikidata item (P8569, query of
 
   [[versions.files]]
   path = "ls-yivo-wikidata-meta.ttl.gz"
-  bytes = 2093
-  sha256 = "7087e201c622affbd3e46ee7c668410353c11efd572c4b8fb5ec10894e23436b"
-  triples = 60
+  bytes = 2235
+  sha256 = "3428b0abe7c5335dcd7f61d05cdcaff4d153dd79d15723cfe2ece4104c802d25"
+  triples = 69
 
 [[changelog]]
 date = "2026-10-12"

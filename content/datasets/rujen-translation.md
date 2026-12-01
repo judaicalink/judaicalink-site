@@ -55,9 +55,9 @@ description = "English: a new translation of all articles by Claude (Haiku 5.5 w
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 2868
-  sha256 = "985d4800a465b988378bbee2c903bb644921f2cd24ddbc1cedd7b35ae070005a"
-  triples = 105
+  bytes = 2968
+  sha256 = "7bd3ae57ca9c98db070c27e2385e253eb216331c709b601918feb5ea47f645f3"
+  triples = 112
 
 [[versions]]
 version = "2026-11-26"
@@ -92,9 +92,9 @@ description = "The translated articles as texts of their own (jl:Text, translati
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 2019
-  sha256 = "8aa8543862c64c4e54a0390848dfa7ff9a1533b83b7e84c698e07d16a53f0bb2"
-  triples = 104
+  bytes = 2235
+  sha256 = "d258208d72224cb92f4bb64956074b1c127ec7f51994c7a4070d4f6ec5756688"
+  triples = 106
 
 [[versions]]
 version = "2026-10-12"
@@ -128,12 +128,13 @@ commit = "2a08eec30199d8d95bdd2593e69e760c33a8d0dd"
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 1798
-  sha256 = "bea228b8a93f27845e02fe73ad8bd9074a74a81d0992f0c2b1abcf5ff48613f5"
-  triples = 96
+  bytes = 2008
+  sha256 = "2ac7fcb7246b9422aff368191f296487b5869306ff5e72c60b56d146e9ba047b"
+  triples = 99
 
 [[versions]]
 version = "2020-09-28"
+data_state = "2020-09-27/2020-09-28"
 issued = "2020-09-28"
 author = "Kai Eckert"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -160,9 +161,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 1961
-  sha256 = "6e40500f88f7291d1cf7c5bc147ec0b82a5171b7771801394ecf649c2775d36e"
-  triples = 90
+  bytes = 2167
+  sha256 = "4c71c6ca32c0ae58e9c2b3807c20cacbd0b60ca0ea0a6a2c8a28ccb4088a7604"
+  triples = 93
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2020-09-28: 2020-09-27/2020-09-28, Google Translate asked on 2020-09-28 for the crawl of 2020-09-28."
 
 [[changelog]]
 date = "2026-11-28"

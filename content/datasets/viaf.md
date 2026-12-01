@@ -43,9 +43,9 @@ description = "From the cascade of 2026-11-26, which adds the places of rujen-ge
 
   [[versions.files]]
   path = "viaf-meta.ttl.gz"
-  bytes = 2724
-  sha256 = "46150ddd88941a6cbd4c9c790c2a2f1fda54533901d18ef4409494482aea9ce5"
-  triples = 80
+  bytes = 2916
+  sha256 = "facb7fe929c5e643e4c9d0868784c565085f820277c60d64499c042c94946527"
+  triples = 97
 
 [[versions]]
 version = "2026-11-11"
@@ -66,9 +66,9 @@ commit = "5c1925e013a0eb6bf7147855d97790dd995572ff"
 
   [[versions.files]]
   path = "viaf-meta.ttl.gz"
-  bytes = 2662
-  sha256 = "e1d443434801bc17f869b05d54d1d419b9456f482c7dc02c35a8ed6cb19a6141"
-  triples = 79
+  bytes = 2852
+  sha256 = "3fcf833a049e07135fee77fe9f040800076e2218b3b85ed7b612930a9030ee01"
+  triples = 96
 
 [[versions]]
 version = "2026-10-26"
@@ -90,9 +90,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-26 (deci
 
   [[versions.files]]
   path = "viaf-meta.ttl.gz"
-  bytes = 2706
-  sha256 = "39b26c8d8b6739ed0e4c9332afae38e55534d574e701dd3feaf4d333635c461a"
-  triples = 80
+  bytes = 2867
+  sha256 = "546f6f474aa708ab56d34da11a77eb9a840f88a4838e17d1eb8b588ef1ab9c74"
+  triples = 97
 
 [[versions]]
 version = "2026-10-19"
@@ -114,9 +114,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-19 (deci
 
   [[versions.files]]
   path = "viaf-meta.ttl.gz"
-  bytes = 2683
-  sha256 = "fa7dffb00a8746888268645ad7390675fe2fb747950b329ef37ef06543ffda4b"
-  triples = 80
+  bytes = 2843
+  sha256 = "f900c0c28765face6e9bb05aa26825989f233b298a6bd4266ad61db77a0e5fb4"
+  triples = 97
 
 [[changelog]]
 date = "2026-11-26"

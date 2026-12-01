@@ -36,9 +36,9 @@ commit = "608798db100c9d0136eabf20fe13916d457230f6"
 
   [[versions.files]]
   path = "ls-nli-legacy-meta.ttl.gz"
-  bytes = 2288
-  sha256 = "ec08758b32bd52ea99d25941ed65cd0dfd690fc74c4ff1e33dc9073b847b71a9"
-  triples = 62
+  bytes = 2498
+  sha256 = "a5a7ff55a6a082d604eb246a93634c9c1c96b7fb6d884f68c383b934985a2c7d"
+  triples = 77
 
 [[changelog]]
 date = "2026-10-12"

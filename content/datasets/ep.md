@@ -50,9 +50,9 @@ description = "On the datasets of 2026-11-26: rujen's articles as texts (descrip
 
   [[versions.files]]
   path = "ep-meta.ttl.gz"
-  bytes = 3793
-  sha256 = "cbbc0f0bb516d8e7e7f21530c5cb3cd56f0b68baa5a25be83a7498e6cd124eae"
-  triples = 176
+  bytes = 3879
+  sha256 = "9fbd37de369c19f4ac3111c5044e40ca8210347556627a5afdb9b471f059e7ca"
+  triples = 178
 
 [[versions]]
 version = "2026-11-11"
@@ -74,9 +74,9 @@ commit = "9d7c7190196f44f08a3c8fca0f301225e0a67c58"
 
   [[versions.files]]
   path = "ep-meta.ttl.gz"
-  bytes = 3655
-  sha256 = "ea3f559541c95018ba5ed8ade30a039a2c87d87f76876471be3d2472405aa483"
-  triples = 175
+  bytes = 3742
+  sha256 = "4b1ff49983696cf38c13b7f4041cda1ef927a2fea741913f71ba2ed296077c0e"
+  triples = 177
 
 [[versions]]
 version = "2026-11-10"
@@ -98,9 +98,9 @@ commit = "6ebe86672092fff6ad48158d5d1a8ac14d68c7c1"
 
   [[versions.files]]
   path = "ep-meta.ttl.gz"
-  bytes = 3650
-  sha256 = "0f6504c1519ec70f9a07d755c5c816448a7ee88d2fa0375af292ab0bdcf4170c"
-  triples = 175
+  bytes = 3739
+  sha256 = "d18235b88894b66c18d0ea9196ea737f1ac64e075e1952b9de6f493a1a8ae56c"
+  triples = 177
 
 [[versions]]
 version = "2026-10-31"
@@ -123,9 +123,9 @@ description = "As 2026-10-26-2, with the GND occupations of gnd 2026-10-31 (99,6
 
   [[versions.files]]
   path = "ep-meta.ttl.gz"
-  bytes = 3714
-  sha256 = "7ae1fc3dc9d3f89f7aea5c7410a1f971d491586da4e69ad2a9b2421d5aa34e3a"
-  triples = 176
+  bytes = 3774
+  sha256 = "2813590c142d5a3a4602ecb7f83cc01a4c971f8ac5cbdb5d68686a95df8522b4"
+  triples = 178
 
 [[versions]]
 version = "2026-10-26-2"
@@ -148,12 +148,13 @@ description = "As 2026-10-26, with the facts of works, organisations and subject
 
   [[versions.files]]
   path = "ep-meta.ttl.gz"
-  bytes = 3677
-  sha256 = "0e71732be4757c6ce57b96cec964931c075e55066557cef743f9108c8c718616"
-  triples = 176
+  bytes = 3762
+  sha256 = "cf8d97c8defa3e410fe4ec6284b4a89fa428bc93e6096ff7c0383eedd67da028"
+  triples = 178
 
 [[versions]]
 version = "2021-05-28"
+data_state = "2014/2021-01-18"
 issued = "2021-05-28"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -190,9 +191,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "ep-meta.ttl.gz"
-  bytes = 3193
-  sha256 = "5536fb2339d73221953443aae454102fecba25b31c09bd09b4e626ce0008e5ef"
-  triples = 124
+  bytes = 3365
+  sha256 = "70f2eecf35ec02724ff9f904b3d11eb63df89e87e16518b80c81dc3652888365"
+  triples = 133
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2021-05-28: 2014/2021-01-18, made from all graphs of the endpoint of 2021 (2014links of 2014 to cm-tagme 2021-01-18); no external data."
 
 [[changelog]]
 date = "2026-11-26"

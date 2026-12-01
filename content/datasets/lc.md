@@ -43,9 +43,9 @@ description = "From the cascade of 2026-11-26, which adds the places of rujen-ge
 
   [[versions.files]]
   path = "lc-meta.ttl.gz"
-  bytes = 3007
-  sha256 = "c6cfa9f815f87dbb696c9af7904001153e1b8e16a8d75cdd01b4da267020f20e"
-  triples = 83
+  bytes = 3201
+  sha256 = "2e0a86f496d01a4663258c40947ae2d723638070221a7ed84713254a89d82b98"
+  triples = 100
 
 [[versions]]
 version = "2026-11-11"
@@ -66,9 +66,9 @@ commit = "5c1925e013a0eb6bf7147855d97790dd995572ff"
 
   [[versions.files]]
   path = "lc-meta.ttl.gz"
-  bytes = 2944
-  sha256 = "8eef29d073a8b33cd639b72090908c9d10522341c2ec1375a6ba4d729a4f90cb"
-  triples = 82
+  bytes = 3143
+  sha256 = "e00a3f82c6c56e42fb7c3f2893988f6ad8373f22d326dfafc3d39d0b53a77eb3"
+  triples = 99
 
 [[versions]]
 version = "2026-10-26"
@@ -90,9 +90,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-26 (deci
 
   [[versions.files]]
   path = "lc-meta.ttl.gz"
-  bytes = 2977
-  sha256 = "f41ebddefc593296ea10afdf105273c17d745f0233a4da35c7984f01c4186578"
-  triples = 83
+  bytes = 3144
+  sha256 = "2b65b8d24f216372ddf8b1376b304fbff181f8afc231b6a899dd3fa2c4e3d59a"
+  triples = 100
 
 [[versions]]
 version = "2026-10-19"
@@ -114,9 +114,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-19 (deci
 
   [[versions.files]]
   path = "lc-meta.ttl.gz"
-  bytes = 2956
-  sha256 = "a99645106d2d48cc0079187169a5d04c2cea7e67a3ea492d86037d2a2946426b"
-  triples = 83
+  bytes = 3141
+  sha256 = "bceab88693d5ebb3812463c6ff296eddfd45caf257d0f958deb19b20d97f89f6"
+  triples = 100
 
 [[versions]]
 version = "2026-10-16"
@@ -138,9 +138,9 @@ description = "The records of the LC Name Authority File JudaicaLink uses, from 
 
   [[versions.files]]
   path = "lc-meta.ttl.gz"
-  bytes = 3358
-  sha256 = "b37e43166627e3eb834b77bd4af08415d7a71b0e1fced796e5850c39dc337e78"
-  triples = 158
+  bytes = 3614
+  sha256 = "dc855706ea6da536d5dc0d800d3e9b1af2b34a39cb70ba21a2a8040c3b0d8483"
+  triples = 176
 
 [[changelog]]
 date = "2026-11-26"

@@ -37,9 +37,9 @@ description = "Made from the epidat repository as 2026-10-16; the cemetery is th
 
   [[versions.files]]
   path = "epidat-meta.ttl.gz"
-  bytes = 3470
-  sha256 = "42ebaafc29a3db2dd9536c79e432e735d314fdb1be0689f8eec7eda5f449f509"
-  triples = 81
+  bytes = 3598
+  sha256 = "6f0a93a2f0cb2aa2c8b0ff8c6fabe31ddba9195623c3f24c18c7ddb88ee8a1e9"
+  triples = 95
 
 [[versions]]
 version = "2026-10-16"
@@ -56,9 +56,9 @@ description = "Made from the repository at 61046f3 as 2026-10-12, with birth dat
 
   [[versions.files]]
   path = "epidat-meta.ttl.gz"
-  bytes = 3393
-  sha256 = "fd0ba30d7b1bc75902807463ef5340e631c4d93019297ba4b315dee692c106fb"
-  triples = 73
+  bytes = 3615
+  sha256 = "1eba9139bb0861bf92b9008186d9b0af234c5f23dfc90359daa96d9d0581d1da"
+  triples = 95
 
 [[versions]]
 version = "2026-10-12"
@@ -75,12 +75,13 @@ description = "Made again from the TEI files of Epidat's research data repositor
 
   [[versions.files]]
   path = "epidat-meta.ttl.gz"
-  bytes = 2661
-  sha256 = "cd377311ff56072b950dfe8e2c783bfed9530873af6ab4f8ad5c227ad261826c"
-  triples = 66
+  bytes = 2874
+  sha256 = "fc7115c7a12d94f29db152ea7781ae72ebba44d463bf21388f734bc20d8f9ab6"
+  triples = 81
 
 [[versions]]
 version = "2023-07-14"
+data_state = "2022-07-30"
 issued = "2023-07-14"
 author = "Benjamin Schnabel"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -92,9 +93,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "epidat-meta.ttl.gz"
-  bytes = 2183
-  sha256 = "100ec89226d9b71fecab2386fae4cdd2b9f2078f2564e20e469ef564db747141"
-  triples = 60
+  bytes = 2300
+  sha256 = "b6395aaa95d455850cd9378b8fe856c6aa83aab6929200059f140ae5400ec03b"
+  triples = 68
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2023-07-14: 2022-07-30, the run of 2022-07-30 against the Epidat interface and lobid, repaired by hand in 2023."
 
 [[changelog]]
 date = "2026-10-18"

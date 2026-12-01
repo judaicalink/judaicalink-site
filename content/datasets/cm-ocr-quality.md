@@ -3,7 +3,7 @@ slug = "cm-ocr-quality"
 title = "OCR quality estimate for Compact Memory pages"
 author = "Kai Eckert"
 date = "2026-10-12"
-kind = "complement"
+kind = "support"
 method = ["statistical"]
 inputs = ["compact-memory"]
 stable = "2026-10-12"
@@ -31,9 +31,9 @@ commit = "b8e227c3dc120eeabdda242096eca3683fbc2683"
 
   [[versions.files]]
   path = "cm-ocr-quality-meta.ttl.gz"
-  bytes = 2236
-  sha256 = "e617aa1832a4c6e676077ff3a5d23a1168fdd606fdab06c3615e013a566723bb"
-  triples = 58
+  bytes = 2494
+  sha256 = "72a43d024fccd541d13d4e61031664980eb83a40a8d1fd815cfc6235959bbc9b"
+  triples = 77
 
 [[changelog]]
 date = "2026-10-12"

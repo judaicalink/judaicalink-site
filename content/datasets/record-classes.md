@@ -33,9 +33,9 @@ description = "On the authority datasets of 2026-11-26."
 
   [[versions.files]]
   path = "record-classes-meta.ttl.gz"
-  bytes = 2628
-  sha256 = "88628f7ef8a65a87537bb5fdef4fc09364332e6544cbcea23cce017cb47192f2"
-  triples = 73
+  bytes = 2735
+  sha256 = "f6b23e58d20ca4c71e827ae6bc25a2a6e0525f2eaf24dcd819f6d9b106c3561f"
+  triples = 80
 
 [[versions]]
 version = "2026-11-11"
@@ -51,9 +51,9 @@ commit = "ab71aadc4c0349c853ae424957b2beae398541e0"
 
   [[versions.files]]
   path = "record-classes-meta.ttl.gz"
-  bytes = 2609
-  sha256 = "5515feb854e2a72606e0ae4d8b9a8441ec42a3077ea2438536b3d429005d5a34"
-  triples = 72
+  bytes = 2715
+  sha256 = "809dcb436df795e1e3b31e242f3865095e77f34e65b0237ef32a87e83308d135"
+  triples = 79
 
 [[versions]]
 version = "2026-10-26"
@@ -70,9 +70,9 @@ description = "The classes of the yivo articles, as 2026-10-18, and of the Footp
 
   [[versions.files]]
   path = "record-classes-meta.ttl.gz"
-  bytes = 2635
-  sha256 = "28104bfce3b42f0d3a51867c2a7d99c315685e61d82dc15eaae12b78f94efa14"
-  triples = 73
+  bytes = 2739
+  sha256 = "23baef9e9c90b1fc830d289f2c8955cdf346f9aa8f0f718f080449cfbff3bcea"
+  triples = 80
 
 [[versions]]
 version = "2026-10-12"
@@ -89,9 +89,9 @@ description = "Classes of the yivo articles: from their Wikidata item, else life
 
   [[versions.files]]
   path = "record-classes-meta.ttl.gz"
-  bytes = 2246
-  sha256 = "c7e3294345d5487cd145e887eafba6d27efa1da1d224d34198e5b79ee9bd3860"
-  triples = 62
+  bytes = 2609
+  sha256 = "ec7211395ae0b34d34f13316a3a5e4bc27165f0981b73d2fc282e146016f556a"
+  triples = 73
 
 [[changelog]]
 date = "2026-11-26"

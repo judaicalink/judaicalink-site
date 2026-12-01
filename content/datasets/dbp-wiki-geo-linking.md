@@ -21,6 +21,7 @@ path = "generators/dbp-wiki-geo-linking"
 
 [[versions]]
 version = "2021-01-13"
+data_state = "2015-04-20/2021-01-13"
 issued = "2021-01-13"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -32,9 +33,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "dbp-wiki-geo-linking-meta.ttl.gz"
-  bytes = 1569
-  sha256 = "b58695a02cc045ff31f7eae26a8ececfe587980fdf64fa582000699bb2a4bfcf"
-  triples = 54
+  bytes = 1849
+  sha256 = "e7507c2458535305af0ad841e1b42a1a02ce50910c9db6042ca9160063b91ca0"
+  triples = 58
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2021-01-13: 2015-04-20/2021-01-13, made from geo-coordinates 2018-08-08 and geo-enriched 2019-12-18, with a GeoNames mirror asked live (notebook of 2021-01-13)."
 
 [[changelog]]
 date = "2025-06-05"

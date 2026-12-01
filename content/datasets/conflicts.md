@@ -4,7 +4,7 @@ title = "Conflicting statements of the records of one person"
 author = "Kai Eckert"
 date = "2026-11-10"
 stable = "2026-11-26"
-kind = "complement"
+kind = "support"
 method = ["rule-based", "deterministic"]
 namespaces = ["conflicts"]
 inputs = ["ep", "records-normalized", "bhr", "dbpedia", "djh", "epidat", "footprints", "gba", "geo-coordinates", "geonames", "gnd", "haskala", "hhkeydocs", "hirsch-family", "jre", "lc", "nli-records", "nrwbibdjg", "rujen", "sosy", "stolpersteine", "ubffm-persons", "viaf", "wikidata", "yivo"]
@@ -33,9 +33,9 @@ description = "On ep 2026-11-26: 3,328 conflicts."
 
   [[versions.files]]
   path = "conflicts-meta.ttl.gz"
-  bytes = 2368
-  sha256 = "f489d309c4a5fb4826de6d92e7990b067e09e707c027261a635900f1a75211b6"
-  triples = 121
+  bytes = 2440
+  sha256 = "6c4ad6f17d584f5596f260f535b26c0e9bbf7e05a96f22adecc82fbefd4e8d95"
+  triples = 123
 
 [[versions]]
 version = "2026-11-11"
@@ -51,9 +51,9 @@ commit = "9d7c7190196f44f08a3c8fca0f301225e0a67c58"
 
   [[versions.files]]
   path = "conflicts-meta.ttl.gz"
-  bytes = 2352
-  sha256 = "7829c43af21984af5c4789a4fe52552d98426cf89021bab4f09c79e144d0fc2a"
-  triples = 120
+  bytes = 2420
+  sha256 = "7eafa300616c3947388cea2190207fa380ccc7862336d4a930b192be333a787d"
+  triples = 122
 
 [[versions]]
 version = "2026-11-10"
@@ -69,9 +69,9 @@ commit = "3724aff43da3a4a0a9e3346352774627ce97f7ee"
 
   [[versions.files]]
   path = "conflicts-meta.ttl.gz"
-  bytes = 2359
-  sha256 = "d99b89c595e7d0893b0f041d84bcf0027837f6ef7560bb3f75b254204d2f73cb"
-  triples = 120
+  bytes = 2431
+  sha256 = "0acbab3032a7ae4f1a2868bad18f0a574ad084bd098b266c110aa0cbf18c5993"
+  triples = 122
 
 [[changelog]]
 date = "2026-11-26"

@@ -44,9 +44,9 @@ description = "From the cascade of 2026-11-26, which adds the places of rujen-ge
 
   [[versions.files]]
   path = "rujen-geonames-meta.ttl.gz"
-  bytes = 3234
-  sha256 = "2ceed8881383ce946e83381592f73f34ea4cd085c373f88ed22e1e41c2a1199a"
-  triples = 84
+  bytes = 3364
+  sha256 = "805156200b2193b078db33648ec9a6aa531e24aeb072787f468ae860fd0bb328"
+  triples = 98
 
 [[changelog]]
 date = "2026-11-26"

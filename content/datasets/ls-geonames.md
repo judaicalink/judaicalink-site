@@ -36,9 +36,9 @@ description = "From the cascade of 2026-11-26, which adds the places of rujen-ge
 
   [[versions.files]]
   path = "ls-geonames-meta.ttl.gz"
-  bytes = 2538
-  sha256 = "eafacfb4dfd6cb33b5ef1c7139ab905c4593a1bc7f3872609fecb6e5142b2ffa"
-  triples = 140
+  bytes = 2607
+  sha256 = "a533ed1c09b04027f4510325c190e4fb37ce3e413bef446068681dd258cfabdc"
+  triples = 142
 
 [[versions]]
 version = "2026-11-11"
@@ -54,9 +54,9 @@ commit = "5c1925e013a0eb6bf7147855d97790dd995572ff"
 
   [[versions.files]]
   path = "ls-geonames-meta.ttl.gz"
-  bytes = 2470
-  sha256 = "c54dd7ac04bee42ee04a1386769a8001d948260ad3e42ec2c9946bf049725cfb"
-  triples = 137
+  bytes = 2540
+  sha256 = "b8ead1e0c985d116161747f4c8dfc5828639004f4cf3a60ba26337d4201712c5"
+  triples = 139
 
 [[versions]]
 version = "2026-10-26"
@@ -73,9 +73,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-26 (deci
 
   [[versions.files]]
   path = "ls-geonames-meta.ttl.gz"
-  bytes = 2494
-  sha256 = "e6af69470834039b0f985249385d565bc8f1d452067151160a52d2e0e6e83d62"
-  triples = 134
+  bytes = 2532
+  sha256 = "f736cc218ec0e54e3d21664d12a8226bda10246e6aee4eab09316f1a1bb1365e"
+  triples = 136
 
 [[versions]]
 version = "2026-10-19"
@@ -92,9 +92,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-19 (deci
 
   [[versions.files]]
   path = "ls-geonames-meta.ttl.gz"
-  bytes = 2576
-  sha256 = "65e703a7fbd1998253627e88f54106f7ce057ab3a9245cc0f27f1c011bf93e4b"
-  triples = 146
+  bytes = 2644
+  sha256 = "5880390ce1d36ca9b1f93262e56aab2cebb5dcc0826ef9e86fddd98b5906566c"
+  triples = 148
 
 [[changelog]]
 date = "2026-11-26"

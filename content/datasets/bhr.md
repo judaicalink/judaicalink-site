@@ -55,9 +55,9 @@ description = "Made from the portal harvest of 2026-10-16; the vocabulary links 
 
   [[versions.files]]
   path = "bhr-meta.ttl.gz"
-  bytes = 2938
-  sha256 = "80218068e022dd329b2306677cc294fb52069792ff3240d78d8358a126eb20c3"
-  triples = 97
+  bytes = 3034
+  sha256 = "0791e5495a41e4c5eb46252ce57ea5a2431682869343bb1c05d5e4d6707be508"
+  triples = 104
 
 [[versions]]
 version = "2026-10-16"
@@ -86,9 +86,9 @@ description = "Made again from the source: a full harvest of the Biographisches 
 
   [[versions.files]]
   path = "bhr-meta.ttl.gz"
-  bytes = 2876
-  sha256 = "4b9edfbcd43949f6643f809ecd52376001c480d5dd220dd657128553df073e1b"
-  triples = 89
+  bytes = 3063
+  sha256 = "8cad671e4a9b71ec21fc950643ab23b3c312780293adb04655a966c9f6bc2690"
+  triples = 104
 
 [[versions]]
 version = "2026-10-12"
@@ -110,12 +110,13 @@ commit = "95dca09e53d201cb60058b58a4b3a3f65541dec4"
 
   [[versions.files]]
   path = "bhr-meta.ttl.gz"
-  bytes = 2404
-  sha256 = "03631e16f3b5089bdc3e88d732e50d05309fc761ca80db6fa004f1a318ae81a3"
-  triples = 77
+  bytes = 2561
+  sha256 = "0711c540e6edd30b60aab0adb9a29df3d9805fa23ff517f6a6961248d2ce58be"
+  triples = 83
 
 [[versions]]
 version = "2018-10-24"
+data_state = "2017/2018-10-24"
 issued = "2018-10-24"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded). The EntityFacts links were on the dumps server but not in the catalogue."
@@ -132,9 +133,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "bhr-meta.ttl.gz"
-  bytes = 2646
-  sha256 = "38843d50dc0f7f3e2281f466b21643d4990121fa64e9f9699fb042086e413090"
-  triples = 83
+  bytes = 2771
+  sha256 = "2a787830a22fba79cffd347d013e08fccc677ff72ade4348ae6751809bb18dd1"
+  triples = 89
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-10-24: 2017/2018-10-24, crawl of the portal 2017-09/10, crawled again before 2018-05-03, EntityFacts asked on 2018-10-24."
 
 [[changelog]]
 date = "2026-10-18"

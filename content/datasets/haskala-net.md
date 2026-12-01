@@ -44,9 +44,9 @@ description = "First version: made from the pages of haskala.net at the Universi
 
   [[versions.files]]
   path = "haskala-net-meta.ttl.gz"
-  bytes = 5233
-  sha256 = "9359877b4baecbdee7762ffce8f8cc698eaddcfdf0aa07afeb75c559d031a312"
-  triples = 89
+  bytes = 5350
+  sha256 = "4cff238d4185be6d00a3d0e9f425cd18452c58c775d2dc17008814b78f588398"
+  triples = 103
 
 [[changelog]]
 date = "2026-11-12"

@@ -46,9 +46,9 @@ commit = "b8e227c3dc120eeabdda242096eca3683fbc2683"
 
   [[versions.files]]
   path = "cm-entities-meta.ttl.gz"
-  bytes = 3240
-  sha256 = "54f61ea9b35c93e466a56cd3e2625297cb30ecc6da72246022e3f308cd4186da"
-  triples = 83
+  bytes = 3633
+  sha256 = "649e9800af5f9347296bf7116e8ab6a2bb3d64e444b01181e26f79f2c3c7080b"
+  triples = 112
 
 [[changelog]]
 date = "2026-10-12"

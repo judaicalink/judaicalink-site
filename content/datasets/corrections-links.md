@@ -31,9 +31,9 @@ description = "On the authority datasets of 2026-11-26."
 
   [[versions.files]]
   path = "corrections-links-meta.ttl.gz"
-  bytes = 2083
-  sha256 = "49b9410b4bff084e4df7eb077e9dd6de58c11a1b338e104e79479eaff301cecc"
-  triples = 84
+  bytes = 2170
+  sha256 = "d2e8322ad231985fd34188fb7ff6c82145fd620c41a9572f2fed95c506907b08"
+  triples = 86
 
 [[versions]]
 version = "2026-11-11"
@@ -48,9 +48,9 @@ commit = "ab71aadc4c0349c853ae424957b2beae398541e0"
 
   [[versions.files]]
   path = "corrections-links-meta.ttl.gz"
-  bytes = 2062
-  sha256 = "f29a48c9e7f5ee932067939ff8dfbe66ce7039390d8333d3b55257df551c422f"
-  triples = 83
+  bytes = 2150
+  sha256 = "8edaa13d9474f9b85870acabf0c5d3fafeb1628ba65d972f0ed83764c71ec99f"
+  triples = 85
 
 [[versions]]
 version = "2026-10-12-2"
@@ -65,9 +65,9 @@ commit = "75c5921ff58df3ecdb3602144958f703b40e4cff"
 
   [[versions.files]]
   path = "corrections-links-meta.ttl.gz"
-  bytes = 2062
-  sha256 = "dbbcc01b4c3afe4c83fa057270fdbe1bd46ff9138163bb0149672e80e71f18f7"
-  triples = 82
+  bytes = 2155
+  sha256 = "e5cb58bd481fde3f4e142be0df0c42b0fcc70792b4a09a478ae805426c65f05a"
+  triples = 84
 
 [[versions]]
 version = "2026-10-12"
@@ -82,9 +82,9 @@ commit = "b3bbaa879db15c0feced64fadaa8ddab38a705e7"
 
   [[versions.files]]
   path = "corrections-links-meta.ttl.gz"
-  bytes = 2018
-  sha256 = "7f7312f39cd825b13420ca155649963d6e5710e1d2e1b8a76f2dcb78ea841c14"
-  triples = 78
+  bytes = 2110
+  sha256 = "70fadc4281c4fe0f725c6887e4c39d64572f0473aff0faa643ec44a5c91caca1"
+  triples = 80
 
 [[changelog]]
 date = "2026-11-26"

@@ -25,6 +25,7 @@ path = "generators/interlinks"
 
 [[versions]]
 version = "2018-07-18"
+data_state = "2014/2018-07-18"
 issued = "2018-07-18"
 author = ["Kai Eckert", "Maral Dadvar"]
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -41,9 +42,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "interlinks-meta.ttl.gz"
-  bytes = 2040
-  sha256 = "cb9d1c5ff8a0b4bfd38bba1d9027651f4b71cbe4c48f2d50bc58aaa4fe182ee2"
-  triples = 74
+  bytes = 2157
+  sha256 = "ef8cc75dc0243e0d27bca0029f564c25da89234531dad25a29842e7941b79381"
+  triples = 81
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-07-18: 2014/2018-07-18, from 2014links and a local triple store of 2017-10 to 2018-07."
 
 [[changelog]]
 date = "2025-06-05"

@@ -28,6 +28,7 @@ path = "generators/gnd-persons"
 
 [[versions]]
 version = "2018-11-29"
+data_state = "2017-04/2018-11-29"
 issued = "2018-11-29"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -74,9 +75,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "gnd-persons-meta.ttl.gz"
-  bytes = 3076
-  sha256 = "605ae8190aca00debff083f57d741209297cfc9dd45d003ed21080d7f77bd4ac"
-  triples = 146
+  bytes = 3256
+  sha256 = "1caef25bf8bdaa0ad5986a9a9dd53d134becb579457e21de99f4ce1e13478b88"
+  triples = 155
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-11-29: 2017-04/2018-11-29, GND in a local triple store of 2017-04, Freimann lists 2018-01, UB Frankfurt list 2018-07, EntityFacts 2018-10-24, ZBW links 2018-11-29."
 
 [[changelog]]
 date = "2026-10-16"

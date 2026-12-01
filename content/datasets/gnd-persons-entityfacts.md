@@ -34,9 +34,9 @@ commit = "b3bbaa879db15c0feced64fadaa8ddab38a705e7"
 
   [[versions.files]]
   path = "gnd-persons-entityfacts-meta.ttl.gz"
-  bytes = 2245
-  sha256 = "a9d54545f768f8bfab46aa96cf6b04176dc9eccb25fc2115571c2fbd2b2c18f9"
-  triples = 74
+  bytes = 2484
+  sha256 = "e0d5d39d20c89c79b70ea4ec4f33a3d99fe08fb288392c17068075e507938180"
+  triples = 88
 
 [[changelog]]
 date = "2026-10-16"

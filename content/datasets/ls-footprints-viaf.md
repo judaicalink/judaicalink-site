@@ -41,9 +41,9 @@ description = "On the authority datasets of 2026-11-26."
 
   [[versions.files]]
   path = "ls-footprints-viaf-meta.ttl.gz"
-  bytes = 2530
-  sha256 = "c479b1571b4bd8643f130f29cb723e7b1ba7579485f9e19fc504be49af129d8c"
-  triples = 78
+  bytes = 2659
+  sha256 = "5017c087c36f31c4daf370fb03883b7d2465082ef9cc68e58f583b3bf692659d"
+  triples = 89
 
 [[versions]]
 version = "2026-11-11"
@@ -64,9 +64,9 @@ commit = "ab71aadc4c0349c853ae424957b2beae398541e0"
 
   [[versions.files]]
   path = "ls-footprints-viaf-meta.ttl.gz"
-  bytes = 2515
-  sha256 = "eb9d5f91a3b386f2e0d52a030deb7d1528acabebc508a2e257a65c7185315ae3"
-  triples = 77
+  bytes = 2643
+  sha256 = "d14c82f833520460838666c708ebb0929af3eff71153bf7b0391953cfb120838"
+  triples = 88
 
 [[versions]]
 version = "2026-10-26"
@@ -88,9 +88,9 @@ description = "Made from footprints 2026-10-26 and the judgements of 2026-10-26 
 
   [[versions.files]]
   path = "ls-footprints-viaf-meta.ttl.gz"
-  bytes = 2524
-  sha256 = "624c0ceb5fa1be166965ebe53b942d4ccb1a42e71f6ba6f0f80ceb1676ee94a7"
-  triples = 78
+  bytes = 2648
+  sha256 = "b302ad0e6d26a711d9998465f3f37546982c7a6fc17b832e13077e0d7595806b"
+  triples = 89
 
 [[changelog]]
 date = "2026-11-26"

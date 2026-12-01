@@ -31,9 +31,9 @@ commit = "d1518a95d15bed4ab1be6602b50a3ee9443c2527"
 
   [[versions.files]]
   path = "judaicalink-agents-meta.ttl.gz"
-  bytes = 1449
-  sha256 = "edf442ae4e127d1efb462c040da4a92171b52ba2e5f1019d3eacc7496934129c"
-  triples = 55
+  bytes = 1538
+  sha256 = "d178b7c35eb2e2046f73f1a768132ba7c42908cb336ab27bb7acdcc4b8dc23bc"
+  triples = 60
 
 [[changelog]]
 date = "2026-10-11"

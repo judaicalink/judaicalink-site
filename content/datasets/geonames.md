@@ -44,9 +44,9 @@ description = "From the cascade of 2026-11-26, which adds the places of rujen-ge
 
   [[versions.files]]
   path = "geonames-meta.ttl.gz"
-  bytes = 2979
-  sha256 = "abc44a5e704e758e54965633277b5c6a75049226116d828e3a3d2e02f088e37d"
-  triples = 81
+  bytes = 3166
+  sha256 = "8e60286f81b1101a0bfedd51e9988938aacaa969ea10acda031b32699d48eb52"
+  triples = 98
 
 [[versions]]
 version = "2026-11-11"
@@ -67,9 +67,9 @@ commit = "5c1925e013a0eb6bf7147855d97790dd995572ff"
 
   [[versions.files]]
   path = "geonames-meta.ttl.gz"
-  bytes = 2897
-  sha256 = "1b525bbfda799d376e6e015d99f145d75f3f4319504f6bd20a3fdd409df0152a"
-  triples = 80
+  bytes = 3085
+  sha256 = "b02185417a92fa71bb197ad9bc94ce754b1aad25e63ebddb492a9fbd3223bd8c"
+  triples = 97
 
 [[versions]]
 version = "2026-10-26"
@@ -91,9 +91,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-26 (deci
 
   [[versions.files]]
   path = "geonames-meta.ttl.gz"
-  bytes = 2955
-  sha256 = "a980feb8d36536fcb96d2d9e7b5f103eab699e46543f2a1758f35ffe8e82bda4"
-  triples = 81
+  bytes = 3114
+  sha256 = "dfc94fb72b89f61a0810c72b1977221de7796822fc77d474208e5ed16e053dfc"
+  triples = 98
 
 [[versions]]
 version = "2026-10-19"
@@ -115,9 +115,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-19 (deci
 
   [[versions.files]]
   path = "geonames-meta.ttl.gz"
-  bytes = 2916
-  sha256 = "9bb7fe4776142b8c619f5098e81dd1e6e02bb966deb599125cdb4cd90dd6ac67"
-  triples = 81
+  bytes = 3089
+  sha256 = "d0243b2f9ed3cb5b65277ea23a272b5a74fd09f3ed8ba5c68c69eb30704561b6"
+  triples = 98
 
 [[versions]]
 version = "2026-10-16"
@@ -139,9 +139,9 @@ description = "The GeoNames features JudaicaLink uses, from the GeoNames dump of
 
   [[versions.files]]
   path = "geonames-meta.ttl.gz"
-  bytes = 3338
-  sha256 = "a0113ca9de471be0b7eaf835b5f2061a3a0af965d7eb51fbcb98892edb4ad708"
-  triples = 159
+  bytes = 3571
+  sha256 = "defcb737c68d8dddecfce9ef4db848fe8ae3e01c8215cdb28b3076c5ed35e4a2"
+  triples = 174
 
 [[changelog]]
 date = "2026-11-26"

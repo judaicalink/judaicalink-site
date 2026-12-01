@@ -44,9 +44,9 @@ description = "From the cascade of 2026-11-26, which adds the places of rujen-ge
 
   [[versions.files]]
   path = "gnd-meta.ttl.gz"
-  bytes = 4373
-  sha256 = "4452e86f19d3d28028caacc78ef5d101cc54c3e92515b9c69165f3e8b4c27614"
-  triples = 179
+  bytes = 4665
+  sha256 = "b525135f0e4af948f50682a50c3c2c80e46b328c1b53e47c8f1dc8dcdf14d06b"
+  triples = 213
 
 [[versions]]
 version = "2026-11-11"
@@ -67,9 +67,9 @@ commit = "655d1164818cefabb86be6f492767b8bc09deed9"
 
   [[versions.files]]
   path = "gnd-meta.ttl.gz"
-  bytes = 4337
-  sha256 = "1a896d22c92b083c7b5eaaa46741a7df274ba6765da6d2e65b423c93be0ceadc"
-  triples = 178
+  bytes = 4601
+  sha256 = "45f3b249a0537623a5a59b18c57716bd87d45530bec0968e9146c2b2116e0955"
+  triples = 212
 
 [[versions]]
 version = "2026-10-31"
@@ -91,9 +91,9 @@ description = "The occupations of the records (50,944), as GND subject headings;
 
   [[versions.files]]
   path = "gnd-meta.ttl.gz"
-  bytes = 4317
-  sha256 = "9333427ee24ff11ffd941ae0276b739e7757af38a190b65d7a156044fbf5d736"
-  triples = 175
+  bytes = 4617
+  sha256 = "80f68cf9d30a2b9ca83e830734abc97c652be4ae0749ac20b112bb387a0651a3"
+  triples = 209
 
 [[versions]]
 version = "2026-10-26"
@@ -115,9 +115,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-26 (deci
 
   [[versions.files]]
   path = "gnd-meta.ttl.gz"
-  bytes = 4329
-  sha256 = "b16c4f1236253b9da236186b576378044558653bbdbe9d7580b83d77bcd65bf7"
-  triples = 175
+  bytes = 4593
+  sha256 = "a8c4d53ae4d3ba8869e30832e7019e3f2531cd0aeaeac3bdc95824b7886a5155"
+  triples = 209
 
 [[versions]]
 version = "2026-10-19"
@@ -139,9 +139,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-19 (deci
 
   [[versions.files]]
   path = "gnd-meta.ttl.gz"
-  bytes = 4350
-  sha256 = "02c5e06c27ffd4c135da5614eb9ab440d5e0d3db1b9342fef857d1f059c7645a"
-  triples = 181
+  bytes = 4624
+  sha256 = "3d26570376bf138b351a2e925f16e795063484608b28f98c19f36067ba88f896"
+  triples = 215
 
 [[versions]]
 version = "2026-10-16"
@@ -163,9 +163,9 @@ description = "The GND records JudaicaLink uses, from the DNB dumps (GND 2026-02
 
   [[versions.files]]
   path = "gnd-meta.ttl.gz"
-  bytes = 4048
-  sha256 = "55e42219b662342d6c6acc524ed3fb9e7a37154ff0399860676a6f834f3ae0d9"
-  triples = 179
+  bytes = 4377
+  sha256 = "40ef08ef5583e7efcc057adcb958f9a46ddb74e639805bd54d49048c39f00cf8"
+  triples = 213
 
 [[changelog]]
 date = "2026-11-26"

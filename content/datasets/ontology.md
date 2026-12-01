@@ -69,9 +69,9 @@ description = "The ontology as of judaicalink-ontology b26c961, as served on ont
 
   [[versions.files]]
   path = "ontology-meta.ttl.gz"
-  bytes = 1710
-  sha256 = "21762f0fca59f12e4326358643be3cac98db973d49409ac306143e31138561c8"
-  triples = 57
+  bytes = 1773
+  sha256 = "0437663d9492631b7293f16808cbf473a8417e4f9bddfa967f7116298c1fe4a2"
+  triples = 61
 
 [[changelog]]
 date = "2026-11-11"

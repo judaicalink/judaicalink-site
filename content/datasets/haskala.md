@@ -59,12 +59,13 @@ description = "Made from the Drupal database of the Library of Haskala (dump of 
 
   [[versions.files]]
   path = "haskala-meta.ttl.gz"
-  bytes = 4556
-  sha256 = "785e7e051f233b03b5e0396f12a1a32a7b4854b683ba235e2cf3f868b2a4c4ec"
-  triples = 104
+  bytes = 4891
+  sha256 = "a3536bc2303e72768aec6c96eb09c0eda276b35205ed88fa23c5ed87cb5042fb"
+  triples = 129
 
 [[versions]]
 version = "2025-03-24"
+data_state = "2015-04-20/2025-03-24"
 issued = "2025-03-24"
 author = "Benjamin Schnabel"
 description = "Regenerated; the persons are split into Haskala.ttl and Haskala_net.ttl (only the first was in the catalogue before). Most birth and death dates and places of the version of 2019 are missing, so 2019-07-01 stays the stable version."
@@ -81,12 +82,13 @@ description = "Regenerated; the persons are split into Haskala.ttl and Haskala_n
 
   [[versions.files]]
   path = "haskala-meta.ttl.gz"
-  bytes = 3450
-  sha256 = "78124c6b505cc0ae4bf2523c7633e6115ff6a39b78a99df990e1d4665d3c47f1"
-  triples = 74
+  bytes = 3612
+  sha256 = "4a4a9da7306b7e366f34aa0906e400b12fa9754fada68924f54df45b95dde68d"
+  triples = 83
 
 [[versions]]
 version = "2019-07-01"
+data_state = "2015-04-20/2019-07-01"
 issued = "2019-07-01"
 author = "Maral Dadvar"
 description = "The enriched version of 2019, with birth and death dates and places."
@@ -98,9 +100,14 @@ description = "The enriched version of 2019, with birth and death dates and plac
 
   [[versions.files]]
   path = "haskala-meta.ttl.gz"
-  bytes = 3288
-  sha256 = "71c92875da22f61234cd799ccc3558a715a8b663142c3e9773802b47c8f1e3ed"
-  triples = 63
+  bytes = 3450
+  sha256 = "8ae3f272bc44de81b0c95620d38a97b627ca1129b0988b6b4fe3c99f7b1fadeb"
+  triples = 72
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the versions made before the framework, by hand: 2025-03-24: 2015-04-20/2025-03-24, the pages of haskala-library.net scraped in 2025, whose content is the database of 2015-04-20; 2019-07-01: 2015-04-20/2019-07-01, the pages of haskala-library.net scraped 2019-04 to 2019-07, whose content is the database of 2015-04-20."
 
 [[changelog]]
 date = "2026-10-13"

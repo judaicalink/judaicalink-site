@@ -45,9 +45,9 @@ description = "As 2026-10-26, with the links of the works to their page on the s
 
   [[versions.files]]
   path = "footprints-meta.ttl.gz"
-  bytes = 3277
-  sha256 = "8f568cbd274202bf69674c56ef505320cbcb8f8521093c1c1766b27d009a394f"
-  triples = 89
+  bytes = 3417
+  sha256 = "7be61031239b06fd0b702aa60889075ef79c0e23fa8337c3eabd63dcecfd31e9"
+  triples = 103
 
 [[versions]]
 version = "2026-10-26"
@@ -70,9 +70,9 @@ description = "Converted from the Footprints API (harvest of 2026-10-19/20): wor
 
   [[versions.files]]
   path = "footprints-meta.ttl.gz"
-  bytes = 3315
-  sha256 = "a7d134789091c728fed76ffe1036150a2a9263fe9c837951c9771489f5499cec"
-  triples = 89
+  bytes = 3428
+  sha256 = "c10402099789fcaefad2282db1c8a0a572c3da89ce77512753f7cac35d24ae48"
+  triples = 103
 
 [[versions]]
 version = "2026-10-12"
@@ -89,12 +89,13 @@ description = "Made from 2024-03-18 with its systematic errors fixed: identifier
 
   [[versions.files]]
   path = "footprints-meta.ttl.gz"
-  bytes = 2352
-  sha256 = "381b7fd633ef18053f7cfb204447e9b7799d27aeb2330d49d976a77e95df0aa3"
-  triples = 64
+  bytes = 2702
+  sha256 = "482da2b16da458dd48a72486915b4f2369063c69d93d472ce8e344ab791ea5b0"
+  triples = 75
 
 [[versions]]
 version = "2025-03-21"
+data_state = "2025-03-21"
 issued = "2025-03-21"
 author = "Benjamin Schnabel"
 description = "Regenerated with a rewritten generator that keeps only the person loop (the book and place sections and the GND, VIAF and translation lookups were dropped, apparently because the old generator no longer ran); contains only the types and names of the resources. 2024-03-18 stays the stable version."
@@ -106,12 +107,13 @@ description = "Regenerated with a rewritten generator that keeps only the person
 
   [[versions.files]]
   path = "footprints-meta.ttl.gz"
-  bytes = 2381
-  sha256 = "0287d0362353ffaa7d1412bd6d6d763f1f31953449a46eb82f7f61b9e0ef267f"
-  triples = 60
+  bytes = 2615
+  sha256 = "9309ae9cdf34739c2c5e1bc3db01b43ce39121369fc4b221cfda2077d503fe99"
+  triples = 65
 
 [[versions]]
 version = "2024-03-18"
+data_state = "2024-03-18"
 issued = "2024-03-18"
 author = "Christian Deuschle"
 description = "The richer version: books with titles, owners, former owners, places, dates of publication, authors and languages; from the backup of the dumps of 2025-02-06."
@@ -123,9 +125,14 @@ description = "The richer version: books with titles, owners, former owners, pla
 
   [[versions.files]]
   path = "footprints-meta.ttl.gz"
-  bytes = 2314
-  sha256 = "57200b629d51a7177f4eb1165498513b038e8abafcef1409db4cd1cf0852b1a3"
-  triples = 60
+  bytes = 2629
+  sha256 = "d5407064d63df12439a52e145b3d60d98e60d462c8f7bf8ccf5dadd965c2d208"
+  triples = 72
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the versions made before the framework, by hand: 2025-03-21: 2025-03-21, the run of 2025-03-21 against the live API; 2024-03-18: 2024-03-18, the run of 2024-03-18 against the live API, lobid and VIAF."
 
 [[changelog]]
 date = "2026-10-26"

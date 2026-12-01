@@ -27,6 +27,7 @@ path = "generators/dbpedia-persons"
 
 [[versions]]
 version = "2018-10-24"
+data_state = "2017-03/2018-10-24"
 issued = "2018-10-24"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -48,9 +49,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "dbpedia-persons-meta.ttl.gz"
-  bytes = 2124
-  sha256 = "1c3afc910668cb8b4e602b71c395995aef55eb1eaedd5b3b607c067108166b63"
-  triples = 87
+  bytes = 2295
+  sha256 = "0f2ef198d560c5006a422c3c5661f88631f8184f59881e969fa58b72e4cccb2f"
+  triples = 97
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-10-24: 2017-03/2018-10-24, DBpedia and Wikidata asked 2017-03, GND 2018-03, EntityFacts 2018-10-24."
 
 [[changelog]]
 date = "2018-04-03"

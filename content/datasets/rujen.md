@@ -44,9 +44,9 @@ description = "The articles as texts of their own (jl:Text); the pages also as a
 
   [[versions.files]]
   path = "rujen-meta.ttl.gz"
-  bytes = 2429
-  sha256 = "f5c2252d9a82e531070d11ea1fa4fad21fc2a225758aecdbf4e290aeb42a1fa4"
-  triples = 80
+  bytes = 2536
+  sha256 = "b4a46d484b40380359cca7911a204dde2f62608c713b33338ad31f64a4580b1c"
+  triples = 88
 
 [[versions]]
 version = "2026-10-18"
@@ -68,9 +68,9 @@ description = "Made from the crawl of 2020; records typed with the classes of th
 
   [[versions.files]]
   path = "rujen-meta.ttl.gz"
-  bytes = 2079
-  sha256 = "7a3028069ed738bbc51e5aa02bf41e0aab3a1bc784ffa79c3d1f02b6d12beffb"
-  triples = 77
+  bytes = 2109
+  sha256 = "e9e271eca6db80c67f7bbbccd66815f0ce2288682a37808d05cee3782be14c5d"
+  triples = 79
 
 [[versions]]
 version = "2026-10-16"
@@ -92,12 +92,13 @@ description = "Made from the crawl of 2020 with two fixes: the page addresses wi
 
   [[versions.files]]
   path = "rujen-meta.ttl.gz"
-  bytes = 2032
-  sha256 = "a135802e8e111feccca0f9167334e2dd2ec2eae57ebaeb5145d121994989a94d"
-  triples = 71
+  bytes = 2119
+  sha256 = "b65ff3de4afeda33dfabd2b16291a6eaa000c1d14406a316de2a4a6adfb6c4c7"
+  triples = 77
 
 [[versions]]
 version = "2020-09-28"
+data_state = "2020-09-27/2020-09-28"
 issued = "2020-09-28"
 author = "Kai Eckert"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -114,9 +115,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "rujen-meta.ttl.gz"
-  bytes = 2141
-  sha256 = "abdcc232b23d7ce6c00fb9e7d82b4749e650790dce90cfb201c3fffdea5ac977"
-  triples = 69
+  bytes = 2277
+  sha256 = "6c441b5d784e613ce406ac79a950a6addefaddcc94daa7631a2450394eb0c10d"
+  triples = 76
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2020-09-28: 2020-09-27/2020-09-28, the crawl of 2020-09-28 (with an HTTP cache since 2020-09-27)."
 
 [[changelog]]
 date = "2026-11-26"

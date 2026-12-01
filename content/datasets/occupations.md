@@ -34,9 +34,9 @@ description = "On the authority datasets of 2026-11-26."
 
   [[versions.files]]
   path = "occupations-meta.ttl.gz"
-  bytes = 2324
-  sha256 = "21d220ebc57b28adc081c346dc9fdeb66d220081384998319b9e28a0f1c8e5db"
-  triples = 80
+  bytes = 2435
+  sha256 = "97a49b33dfdbc269f4c97030adf53729c003477466487f3eef0f390f97fe61b6"
+  triples = 88
 
 [[versions]]
 version = "2026-11-11"
@@ -52,9 +52,9 @@ commit = "ab71aadc4c0349c853ae424957b2beae398541e0"
 
   [[versions.files]]
   path = "occupations-meta.ttl.gz"
-  bytes = 2310
-  sha256 = "a09eee224068013bf4b87216561a0e64a3e20216a7ed66add0a61b997ec013dc"
-  triples = 79
+  bytes = 2420
+  sha256 = "6b36a4051093053ce56b7a46fc24ef79fd39ced85469e67b113ed5d34142e42f"
+  triples = 87
 
 [[versions]]
 version = "2026-10-31"
@@ -71,9 +71,9 @@ description = "The 2,535 GND subject headings of the occupations of gnd and thei
 
   [[versions.files]]
   path = "occupations-meta.ttl.gz"
-  bytes = 2335
-  sha256 = "5e9f3091bfab79c921a7aba58a18053f84eddee959738e9994b3bb3ab450a699"
-  triples = 80
+  bytes = 2454
+  sha256 = "e659594fb45b8ea68b00518d90ad8b3aae176e3aef03d5e589ec65bb4a8290bb"
+  triples = 88
 
 [[changelog]]
 date = "2026-11-26"

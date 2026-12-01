@@ -4,7 +4,7 @@ title = "Quality annotations for the JudaicaLink datasets"
 author = "Kai Eckert"
 date = "2026-10-12"
 stable = "2026-11-26"
-kind = "complement"
+kind = "support"
 method = ["rule-based"]
 namespaces = ["quality-annotations"]
 inputs = ["bhr", "dbpedia-persons", "djh", "epidat", "footprints", "geo-enriched", "gnd-persons", "gnd-persons-entityfacts", "haskala", "hhkeydocs", "hirsch-family", "jre", "nli-records", "sosy", "ubffm-persons", "compact-memory", "geo-coordinates", "nrwbibdjg"]
@@ -33,9 +33,9 @@ description = "On the authority datasets of 2026-11-26."
 
   [[versions.files]]
   path = "quality-annotations-meta.ttl.gz"
-  bytes = 2538
-  sha256 = "6c91eb0776ba20cbcf7b5922650eea02e8b2513de5045fb6383cbe61bf6febe3"
-  triples = 107
+  bytes = 2605
+  sha256 = "a85b69ae382ac725ca8720db91c62aede7b7613a4a809d1bfd05f78ac41030b7"
+  triples = 109
 
 [[versions]]
 version = "2026-11-11"
@@ -51,9 +51,9 @@ commit = "ab71aadc4c0349c853ae424957b2beae398541e0"
 
   [[versions.files]]
   path = "quality-annotations-meta.ttl.gz"
-  bytes = 2523
-  sha256 = "04355173a07bbea781aeb84b28ee4a0537575126c16a0e622857a42ca45013d1"
-  triples = 106
+  bytes = 2593
+  sha256 = "fd458340802d18f3e8def2325f3326a51c93857d2e00001f0ab40378eea42a86"
+  triples = 108
 
 [[versions]]
 version = "2026-10-12"
@@ -69,9 +69,9 @@ commit = "75c5921ff58df3ecdb3602144958f703b40e4cff"
 
   [[versions.files]]
   path = "quality-annotations-meta.ttl.gz"
-  bytes = 2622
-  sha256 = "6ea5b4de21f1ce3a9c51e76fc08c6462af024ccb844371e95151be0800d62604"
-  triples = 116
+  bytes = 2772
+  sha256 = "66fe44864dd3c76c6170006cb9cbcb608da621244358d712575b35221c1cf834"
+  triples = 123
 
 [[changelog]]
 date = "2026-11-26"

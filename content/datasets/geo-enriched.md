@@ -36,9 +36,9 @@ description = "On the authority datasets of 2026-11-26."
 
   [[versions.files]]
   path = "geo-enriched-meta.ttl.gz"
-  bytes = 3107
-  sha256 = "859a99435701ec851b804886e1361abd16299359697d815c5a81f1607d93f353"
-  triples = 122
+  bytes = 3232
+  sha256 = "e1172d2353c2ade629a34a58fb00718f75c2daeaa7435598adef8eb90f8a684a"
+  triples = 130
 
 [[versions]]
 version = "2026-11-11"
@@ -54,9 +54,9 @@ commit = "ab71aadc4c0349c853ae424957b2beae398541e0"
 
   [[versions.files]]
   path = "geo-enriched-meta.ttl.gz"
-  bytes = 3113
-  sha256 = "53dc79c31135a3607d86e9ec984edf4dd6a99ad0f787964c609a2c63cc14bccc"
-  triples = 121
+  bytes = 3237
+  sha256 = "dafbf3721b6f1370ec69a0541cc11f8019fab9472cd75791b12ffd7cbf0ead7d"
+  triples = 129
 
 [[versions]]
 version = "2026-11-10"
@@ -72,9 +72,9 @@ commit = "6ebe86672092fff6ad48158d5d1a8ac14d68c7c1"
 
   [[versions.files]]
   path = "geo-enriched-meta.ttl.gz"
-  bytes = 3142
-  sha256 = "755696b7f6b36f4ff379158dad81ee3f2f0880eeae08d5faab7136d1bc7c7a98"
-  triples = 121
+  bytes = 3268
+  sha256 = "3372af1f508bf2469606246a26a3e74a3d3ffd4230b7f48d517e6f8f347dcefd"
+  triples = 129
 
 [[versions]]
 version = "2026-10-16"
@@ -91,12 +91,13 @@ description = "Made again (decision 0024): the birth and death places that our r
 
   [[versions.files]]
   path = "geo-enriched-meta.ttl.gz"
-  bytes = 3128
-  sha256 = "3cb578e03ca66c4995202176014a3e0f48d406d4518bd93c46ed39d1eef61ff1"
-  triples = 114
+  bytes = 3258
+  sha256 = "e2c54fa8f7aa361e01d81d67e73f7a62c53bf42b69114d34bf17702640819fd2"
+  triples = 123
 
 [[versions]]
 version = "2019-12-18"
+data_state = "2015-04-20/2019-12-18"
 issued = "2019-12-18"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -138,9 +139,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "geo-enriched-meta.ttl.gz"
-  bytes = 2225
-  sha256 = "5d63ce17eaec0c04d4eab1d249c871e75aff117b4b1c6dcc7d7c0b900e620045"
-  triples = 117
+  bytes = 2681
+  sha256 = "e0fbd5e1e18dd10e04b011a7d18d380953e2365459244d1b79bf06916438745b"
+  triples = 123
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2019-12-18: 2015-04-20/2019-12-18, made from bhr, djh, gnd-persons, haskala 2019, hirsch-family and ubffm-persons, with the GeoNames API asked live in 2019."
 
 [[changelog]]
 date = "2026-11-26"

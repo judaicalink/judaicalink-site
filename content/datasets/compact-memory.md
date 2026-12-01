@@ -44,12 +44,13 @@ description = "The whole corpus of the full-text index: the corpus resource, 336
 
   [[versions.files]]
   path = "compact-memory-meta.ttl.gz"
-  bytes = 3164
-  sha256 = "530862aa998b4b462a02a09c426ae3d8752d47a0304011e6cc4088b5176b0272"
-  triples = 76
+  bytes = 3508
+  sha256 = "252a855449727d61fd4ee10d2d8b6445322e6a789ad5eeb738665c3cbe5786f1"
+  triples = 107
 
 [[versions]]
 version = "2021-01-18"
+data_state = "2020-06-15/2021-01-18"
 issued = "2021-01-18"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -61,9 +62,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "compact-memory-meta.ttl.gz"
-  bytes = 2027
-  sha256 = "6c8268a808e4dfd83b31119f1a8814bee9ea0e0e57f9518dfea967f16804c6a2"
-  triples = 58
+  bytes = 2089
+  sha256 = "8cdcc46081286e4cc1f1a714bd8a0374e762bba492ca5253966f76963e7be445"
+  triples = 62
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2021-01-18: 2020-06-15/2021-01-18, the page table of 2020-06-15 and the annotation of cm-tagme 2021-01-18."
 
 [[changelog]]
 date = "2026-10-12"

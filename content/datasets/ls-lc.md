@@ -36,9 +36,9 @@ description = "From the cascade of 2026-11-26, which adds the places of rujen-ge
 
   [[versions.files]]
   path = "ls-lc-meta.ttl.gz"
-  bytes = 2581
-  sha256 = "d5e098fa3ed2020c665959884092eb3c0ab6b930b01e1eadb4a1a4d7541d0cb3"
-  triples = 140
+  bytes = 2649
+  sha256 = "20fb02b39276a6a1a564b371d7437b41ba4763cd17fd6b0da09482d8b21aaaf5"
+  triples = 142
 
 [[versions]]
 version = "2026-11-11"
@@ -54,9 +54,9 @@ commit = "5c1925e013a0eb6bf7147855d97790dd995572ff"
 
   [[versions.files]]
   path = "ls-lc-meta.ttl.gz"
-  bytes = 2534
-  sha256 = "2e386c3bff22459ce7f11232ebe7fd861abc3428043b15569d52519e1c6510e1"
-  triples = 137
+  bytes = 2604
+  sha256 = "b6376a371c499dee6d33a531c647b4af1ff4c600fdd3d4cfb7e6275d4118b33a"
+  triples = 139
 
 [[versions]]
 version = "2026-10-26"
@@ -73,9 +73,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-26 (deci
 
   [[versions.files]]
   path = "ls-lc-meta.ttl.gz"
-  bytes = 2555
-  sha256 = "32c2e76ace9b8a27eccc4e5c6e9d9dc6d3d9f3b69d359ec0a20f4aa2557b865b"
-  triples = 134
+  bytes = 2595
+  sha256 = "3c5d0fac1a452cb9d50660e1d30378e0fa646749c8d4c7c93ed73a1da5f8ffc1"
+  triples = 136
 
 [[versions]]
 version = "2026-10-19"
@@ -92,9 +92,9 @@ description = "Made in the cascade of the authority datasets of 2026-10-19 (deci
 
   [[versions.files]]
   path = "ls-lc-meta.ttl.gz"
-  bytes = 2633
-  sha256 = "571172b66d95bf6c0ab9612277904202c90733003cdf7b96d12fe8885a7e63ec"
-  triples = 146
+  bytes = 2712
+  sha256 = "6358ed13fa573ded2c66284cabd818ef8299acfb7f9f073e3eab91b0e756db31"
+  triples = 148
 
 [[changelog]]
 date = "2026-11-26"

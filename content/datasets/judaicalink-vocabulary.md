@@ -50,9 +50,9 @@ commit = "60eec2e747b7fe4cd05e84ad2a62c8fa694b3266"
 
   [[versions.files]]
   path = "judaicalink-vocabulary-meta.ttl.gz"
-  bytes = 1519
-  sha256 = "ef227244f8769f01a85b2ec6def1cd0b84bf08f990b47e44629d298134fdf8ed"
-  triples = 55
+  bytes = 1623
+  sha256 = "73a56cf69b8e1af59d9167cce55170e5e8e230939b9b49fec1805c40567358f6"
+  triples = 58
 
 [[changelog]]
 date = "2026-10-26"
