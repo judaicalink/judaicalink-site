@@ -27,7 +27,7 @@ path = "generators/ubffm-persons"
 
 [[versions]]
 version = "2019-01-24"
-data_state = "2019-01-24"
+rests_on = ["inputs:ubffm/catalogue-export-2019"]
 issued = "2019-01-24"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -44,9 +44,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "ubffm-persons-meta.ttl.gz"
-  bytes = 2017
-  sha256 = "38a26d1459bca17fc239636d6995356228a014b24e2478fc0eab64c22ac3a6d6"
-  triples = 77
+  bytes = 2088
+  sha256 = "ae23aa561cf843b9d47dff8d78ed73f7e87c44d429ed99695a505945708b7c42"
+  triples = 82
 +++
 <!-- Copy of catalog/ubffm-persons.md of https://github.com/judaicalink/judaicalink-data (jl sync-site); change it there. -->
 This first dataset contains authors names from Judaica collection of University Library of Frankfurt.
@@ -56,6 +56,6 @@ This first dataset contains authors names from Judaica collection of University 
 Moreover, the authors for whom a GND-ID was available, were further enriched with their personal information extracted from GND.[[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2019-01-24: 2019-01-24, a catalogue export of UB Frankfurt and a local GND, not on file; the date of the file (upper bound)."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2019-01-24: 2019-01-24, a catalogue export of UB Frankfurt and a local GND, not on file; the date of the file (upper bound)."
 
 

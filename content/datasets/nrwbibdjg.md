@@ -43,7 +43,7 @@ description = "Made from a new harvest of the bibliography (BEACON and the list 
 
 [[versions]]
 version = "2024-05-24"
-data_state = "2024-05-24"
+rests_on = ["inputs:nrwbibdjg/live-2024-05-24"]
 issued = "2024-05-24"
 author = "Christian Deuschle"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -55,14 +55,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "nrwbibdjg-meta.ttl.gz"
-  bytes = 2174
-  sha256 = "63199628668654342e760ade88a3617ba63b52344a10641ff20d9641aa0a9c6e"
-  triples = 70
+  bytes = 2240
+  sha256 = "93e08f6fd6d571925acd7226a719ae883c023fdb369cbde6ed6910cff23a4f37"
+  triples = 76
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2024-05-24: 2024-05-24, the run of 2024-05-24 against the BEACON, the OPAC and the DNB."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2024-05-24: 2024-05-24, the run of 2024-05-24 against the BEACON, the OPAC and the DNB."
 
 [[changelog]]
 date = "2026-10-18"

@@ -154,7 +154,31 @@ description = "As 2026-10-26, with the facts of works, organisations and subject
 
 [[versions]]
 version = "2021-05-28"
-data_state = "2014/2021-01-18"
+rests_on = [
+  "2014links/2017-02-15",
+  "bhr/2018-10-24",
+  "cm-tagme/2021-01-18",
+  "compact-memory/2021-01-18",
+  "compact-memory-supp/2021-01-19",
+  "date-enriched/2020-07-31",
+  "dbp-wiki-geo-linking/2021-01-13",
+  "dbpedia-persons/2018-10-24",
+  "djh/2018-10-22",
+  "geo-coordinates/2018-08-08",
+  "geo-enriched/2019-12-18",
+  "gnd-persons/2018-11-29",
+  "haskala/2019-07-01",
+  "hirsch-family/2018-10-30",
+  "interlinks/2018-07-18",
+  "jre/2019-11-29",
+  "nli-persons/2019-01-25",
+  "rujen/2020-09-28",
+  "rujen-translation/2020-09-28",
+  "stolpersteine/2020-10-06",
+  "stolpersteine/2018-11-26",
+  "ubffm-persons/2019-01-24",
+  "yivo/2020-09-30",
+]
 issued = "2021-05-28"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -191,14 +215,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "ep-meta.ttl.gz"
-  bytes = 3365
-  sha256 = "70f2eecf35ec02724ff9f904b3d11eb63df89e87e16518b80c81dc3652888365"
-  triples = 133
+  bytes = 3656
+  sha256 = "0d9bd3efff6636ea8414cb4fad34b37fb34443df4ad873ff552d68bfafc69172"
+  triples = 156
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2021-05-28: 2014/2021-01-18, made from all graphs of the endpoint of 2021 (2014links of 2014 to cm-tagme 2021-01-18); no external data."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2021-05-28: 2014/2021-01-18, made from all graphs of the endpoint of 2021 (2014links of 2014 to cm-tagme 2021-01-18); no external data."
 
 [[changelog]]
 date = "2026-11-26"

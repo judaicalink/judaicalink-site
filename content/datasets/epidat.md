@@ -81,7 +81,7 @@ description = "Made again from the TEI files of Epidat's research data repositor
 
 [[versions]]
 version = "2023-07-14"
-data_state = "2022-07-30"
+rests_on = ["inputs:epidat/harvest-2022-07-30"]
 issued = "2023-07-14"
 author = "Benjamin Schnabel"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -93,14 +93,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "epidat-meta.ttl.gz"
-  bytes = 2300
-  sha256 = "b6395aaa95d455850cd9378b8fe856c6aa83aab6929200059f140ae5400ec03b"
-  triples = 68
+  bytes = 2355
+  sha256 = "7c31d09feac33a85249c3c186efe1be507cebb3a3ba5187cd29a2556bf30c41c"
+  triples = 74
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2023-07-14: 2022-07-30, the run of 2022-07-30 against the Epidat interface and lobid, repaired by hand in 2023."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2023-07-14: 2022-07-30, the run of 2022-07-30 against the Epidat interface and lobid, repaired by hand in 2023."
 
 [[changelog]]
 date = "2026-10-18"

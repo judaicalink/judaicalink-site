@@ -98,7 +98,7 @@ description = "Made from the crawl of 2020 with two fixes: the page addresses wi
 
 [[versions]]
 version = "2020-09-28"
-data_state = "2020-09-27/2020-09-28"
+rests_on = ["inputs:rujen/crawl-2020"]
 issued = "2020-09-28"
 author = "Kai Eckert"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -115,14 +115,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "rujen-meta.ttl.gz"
-  bytes = 2277
-  sha256 = "6c441b5d784e613ce406ac79a950a6addefaddcc94daa7631a2450394eb0c10d"
-  triples = 76
+  bytes = 2322
+  sha256 = "046c6c377b3ea3ca25a7119fb0475ba64515ce2102b97237a2e5b23f286b2e1c"
+  triples = 82
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2020-09-28: 2020-09-27/2020-09-28, the crawl of 2020-09-28 (with an HTTP cache since 2020-09-27)."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2020-09-28: 2020-09-27/2020-09-28, the crawl of 2020-09-28 (with an HTTP cache since 2020-09-27)."
 
 [[changelog]]
 date = "2026-11-26"

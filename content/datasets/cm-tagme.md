@@ -25,7 +25,7 @@ path = "generators/cm-tagme"
 
 [[versions]]
 version = "2021-01-18"
-data_state = "2020-06-15/2021-01-18"
+rests_on = ["inputs:compact-memory/ocr-xml-2020-06-15", "inputs:compact-memory/tagme-2020"]
 issued = "2021-01-18"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -42,14 +42,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "cm-tagme-meta.ttl.gz"
-  bytes = 1965
-  sha256 = "b97950ad86953b801c505e41468d0d90c4d19e527bf4f625b0bf498af70b2bd4"
-  triples = 78
+  bytes = 2076
+  sha256 = "58853a482098d6d859c93ef321ed317394738cb4dbe6b609e48cc242d6b6be6c"
+  triples = 88
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2021-01-18: 2020-06-15/2021-01-18, the OCR of the UB Frankfurt delivery of 2020-06-15, annotated by TagMe in 2020 (date not on file)."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2021-01-18: 2020-06-15/2021-01-18, the OCR of the UB Frankfurt delivery of 2020-06-15, annotated by TagMe in 2020 (date not on file)."
 
 [[changelog]]
 date = "2025-06-05"

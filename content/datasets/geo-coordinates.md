@@ -48,7 +48,7 @@ description = "Made from 2018-08-08 with its places in the namespace geo-coordin
 
 [[versions]]
 version = "2018-08-08"
-data_state = "2017/2018-08-08"
+rests_on = ["inputs:judaicalink/fuseki-2018-08-08", "inputs:gnd/fuseki-2017"]
 issued = "2018-08-08"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -60,14 +60,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "geo-coordinates-meta.ttl.gz"
-  bytes = 1848
-  sha256 = "2fab599990fbb43b9eaa059123e4adf6e3ced3ba89196caa533c00984fff1385"
-  triples = 68
+  bytes = 1961
+  sha256 = "c23e3fe4daf9e1c71483d3301b3f4c1cd93d3baeb33f69aba87eea38c6b53954"
+  triples = 78
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-08-08: 2017/2018-08-08, GND and places in a local triple store of 2018 (GND snapshot of 2017 or later)."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2018-08-08: 2017/2018-08-08, GND and places in a local triple store of 2018 (GND snapshot of 2017 or later)."
 
 [[changelog]]
 date = "2026-10-12"

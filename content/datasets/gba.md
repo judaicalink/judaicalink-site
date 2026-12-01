@@ -44,7 +44,7 @@ description = "Made by the framework from gidal.csv (2022-07-08), with common te
 
 [[versions]]
 version = "2025-03-21"
-data_state = "2022-07-08"
+rests_on = ["inputs:gba/gidal-csv-2022-07-08"]
 issued = "2025-03-21"
 author = "Benjamin Schnabel"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -56,14 +56,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "gba-meta.ttl.gz"
-  bytes = 2320
-  sha256 = "6f65595dedb862ff7f284ad9243413c6cca197c2ae64618595954e216b5e6e04"
-  triples = 66
+  bytes = 2428
+  sha256 = "c56c9b545f1b11604e3f289bfaabe9d0c05ed2eb9fe15bace10c0ac0066b1015"
+  triples = 72
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2025-03-21: 2022-07-08, the table gidal.csv of 2022-07-08."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2025-03-21: 2022-07-08, the table gidal.csv of 2022-07-08."
 
 [[changelog]]
 date = "2026-10-18"

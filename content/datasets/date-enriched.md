@@ -23,7 +23,16 @@ path = "generators/date-enriched"
 
 [[versions]]
 version = "2020-07-31"
-data_state = "2015-04-20/2019-11-29"
+rests_on = [
+  "bhr/2018-10-24",
+  "dbpedia-persons/2018-10-24",
+  "djh/2018-10-22",
+  "gnd-persons/2018-11-29",
+  "jre/2019-11-29",
+  "ubffm-persons/2019-01-24",
+  "nli-persons/2019-01-25",
+  "haskala/2019-07-01",
+]
 issued = "2020-07-31"
 author = "Kai Eckert"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -35,14 +44,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "date-enriched-meta.ttl.gz"
-  bytes = 1842
-  sha256 = "44b3c1fe51fde6f308add06ba8257d8eec452b1478a0e25d354eee62018fd1e9"
-  triples = 60
+  bytes = 1942
+  sha256 = "a6e76da8c4a012319b1c0a0574e018394b38d5d61d2714027c3306b673204122"
+  triples = 68
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2020-07-31: 2015-04-20/2019-11-29, made from bhr, dbpedia-persons, djh and gnd-persons 2018, jre 2019-11-29, ubffm-persons 2019-01-24, nli-persons 2019-01-25 and haskala 2019-07-01: the interval of their data states."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2020-07-31: 2015-04-20/2019-11-29, made from bhr, dbpedia-persons, djh and gnd-persons 2018, jre 2019-11-29, ubffm-persons 2019-01-24, nli-persons 2019-01-25 and haskala 2019-07-01: the interval of their data states."
 
 [[changelog]]
 date = "2026-10-17"

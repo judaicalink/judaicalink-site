@@ -121,7 +121,7 @@ commit = "bd358b927714061b3dd280c78c9b78c83a02c720"
 
 [[versions]]
 version = "2017-02-15"
-data_state = "2014"
+rests_on = ["inputs:rujen/crawl-2014", "inputs:yivo/crawl-2014", "inputs:2014links/endpoints-2014"]
 issued = "2017-02-15"
 author = "Dominique Ritze"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -188,14 +188,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "2014links-meta.ttl.gz"
-  bytes = 2769
-  sha256 = "33f1785d968b75b2d989c52c7c5c16e06608fc219bff5ec6ce3e7845b6b6ccc1"
-  triples = 200
+  bytes = 2908
+  sha256 = "a4c6add8f2d01ba3bb011331c2456b16467209f1fcee9639736f48d6b9c09074"
+  triples = 215
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2017-02-15: 2014, the Silk runs of 2014 against the live endpoints (generators/2014links/README.md)."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2017-02-15: 2014, the Silk runs of 2014 against the live endpoints (generators/2014links/README.md)."
 
 [[changelog]]
 date = "2026-10-19"

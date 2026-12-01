@@ -27,7 +27,11 @@ path = "generators/dbpedia-persons"
 
 [[versions]]
 version = "2018-10-24"
-data_state = "2017-03/2018-10-24"
+rests_on = [
+  "inputs:web-caches/dbpedia-wikidata-2017-03",
+  "inputs:gnd/fuseki-2017",
+  "inputs:gnd/entityfacts-2018-10-24",
+]
 issued = "2018-10-24"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -49,14 +53,14 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "dbpedia-persons-meta.ttl.gz"
-  bytes = 2295
-  sha256 = "0f2ef198d560c5006a422c3c5661f88631f8184f59881e969fa58b72e4cccb2f"
-  triples = 97
+  bytes = 2482
+  sha256 = "182104d676f2813f3dc4a3f51185ee3f998dfa20cbc8692d16a8a83f363f1d1b"
+  triples = 113
 
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-10-24: 2017-03/2018-10-24, DBpedia and Wikidata asked 2017-03, GND 2018-03, EntityFacts 2018-10-24."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2018-10-24: 2017-03/2018-10-24, DBpedia and Wikidata asked 2017-03, GND 2018-03, EntityFacts 2018-10-24."
 
 [[changelog]]
 date = "2018-04-03"

@@ -23,7 +23,7 @@ path = "generators/hirsch-family"
 
 [[versions]]
 version = "2018-10-30"
-data_state = "2018-10-30"
+rests_on = ["inputs:hirsch-family/csv-2018-10-30"]
 issued = "2018-10-30"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -35,9 +35,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "hirsch-family-meta.ttl.gz"
-  bytes = 2161
-  sha256 = "61525c51ad739d53727a4c86f7fcb285a1d29b23886f46a5c7ebf1e05dc5999c"
-  triples = 66
+  bytes = 2251
+  sha256 = "c3208b415d84d75894e92c82ababf9aafc1a66ce0a5ca0feb80b561750d7451c"
+  triples = 72
 +++
 <!-- Copy of catalog/hirsch-family.md of https://github.com/judaicalink/judaicalink-data (jl sync-site); change it there. -->
 The information regarding Hirsch family is gathered by Jüdische Leben in Unterfranken - Biographische Datenbank e.V. (Jewish Life in Lower Franconia - Biographical Database e.V. ).
@@ -52,6 +52,6 @@ Origin: Biographical database - Jewish Lower Franconia
 http://www.historisches-unterfranken.uni-wuerzburg.de/juf/Datenbank/[[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-10-30: 2018-10-30, the CSV export of 2018-10-30 (or earlier)."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2018-10-30: 2018-10-30, the CSV export of 2018-10-30 (or earlier)."
 
 
