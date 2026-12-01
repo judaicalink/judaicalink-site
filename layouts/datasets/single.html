@@ -7,6 +7,7 @@
 {{ $vocab := site.Data.catalogvocabulary }}
 {{ $prefixes := site.Data.dataindex.locations.dumps }}
 {{ $exposed := site.Params.dumpLocations }}
+{{ $states := index site.Data.datastates $slug }}
 <main class="row">
 	<div class="col-md-12 col-lg-9 col-xl-8 dataset">
 		<h3>{{ .Title }}</h3>
@@ -51,6 +52,9 @@
 		    {{ if $auto }}<br><small>Automated: statements made by a method that can be wrong individually and were not checked one by one.</small>{{ end }}
 		  </td></tr>
 		  {{ end }}
+		  {{ with $p.stable }}{{ with $states }}{{ with index . $p.stable }}{{ with .state }}
+		  <tr><th>Data state:</th><td>{{ replace . "/" " – " }}<br><small>The dates of the sources the stable version rests on (export, dump, crawl, requests to an API).</small></td></tr>
+		  {{ end }}{{ end }}{{ end }}{{ end }}
 		  {{ with $p.website }}
 		  <tr><th>Source:</th><td><a href="{{ . }}">{{ . }}</a></td></tr>
 		  {{ end }}
@@ -105,6 +109,18 @@
 		      {{ with $v.author }}· {{ if reflect.IsSlice . }}{{ delimit . ", " }}{{ else }}{{ . }}{{ end }}{{ end }}
 		    </summary>
 		    {{ with $v.description }}<p class="mt-2">{{ . | markdownify }}</p>{{ end }}
+		    {{ $st := dict }}{{ with $states }}{{ with index . $v.version }}{{ $st = . }}{{ end }}{{ end }}
+		    {{ with $st.state }}<p class="mb-1"><b>Data state:</b> {{ replace . "/" " – " }}</p>{{ end }}
+		    {{ with $st.bases }}
+		    <details class="mb-2"><summary>Rests on ({{ len . }})</summary>
+		    <ul class="small mb-0">
+		      {{ range . }}
+		      {{ if .input }}<li>{{ .title }}: {{ replace .date "/" " – " }}</li>
+		      {{ else }}<li><a href="/datasets/{{ .dataset }}/">{{ .title }}</a>, version {{ .version }}{{ with .state }}: {{ replace . "/" " – " }}{{ end }}</li>{{ end }}
+		      {{ end }}
+		    </ul>
+		    </details>
+		    {{ end }}
 		    <div class="table-responsive">
 		    <table class="table table-sm">
 		      <tr><th>File</th><th class="text-right">Size</th><th class="text-right">Triples</th><th>SHA-256</th></tr>
