@@ -135,8 +135,8 @@ commit = "75c5921ff58df3ecdb3602144958f703b40e4cff"
 
   [[versions.files]]
   path = "records-normalized-meta.ttl.gz"
-  bytes = 3478
-  sha256 = "9683958311103c2caded84d213d460ba196bc6571cc9cb41eafc14f1cff58548"
+  bytes = 3480
+  sha256 = "ad082f0c8618ff3266bd4faa9e5461d8d50c28255d5c8d60273208a43cfe963a"
   triples = 143
 
 [[changelog]]

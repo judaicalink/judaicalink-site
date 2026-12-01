@@ -59,8 +59,8 @@ description = "Made from the Drupal database of the Library of Haskala (dump of 
 
   [[versions.files]]
   path = "haskala-meta.ttl.gz"
-  bytes = 4891
-  sha256 = "a3536bc2303e72768aec6c96eb09c0eda276b35205ed88fa23c5ed87cb5042fb"
+  bytes = 4882
+  sha256 = "74f8377c55cc067db9d56f1f97d29a4c89afc38b518026ce05783a1527bef91d"
   triples = 129
 
 [[versions]]

@@ -70,7 +70,7 @@ commit = "75c5921ff58df3ecdb3602144958f703b40e4cff"
   [[versions.files]]
   path = "quality-annotations-meta.ttl.gz"
   bytes = 2772
-  sha256 = "66fe44864dd3c76c6170006cb9cbcb608da621244358d712575b35221c1cf834"
+  sha256 = "853c8c2e69d81b43592e2a512eb129e82848ffd22fc0e2c059507e786c49d1a9"
   triples = 123
 
 [[changelog]]
