@@ -1,0 +1,4 @@
+{{/* A data state (EDTF date or interval, judaicalink-data 0054) in years only: "2020" or "2014 – 2021". */}}
+{{- $p := split . "/" -}}
+{{- $a := substr (index $p 0) 0 4 -}}{{- $b := substr (index $p (sub (len $p) 1)) 0 4 -}}
+{{- if eq $a $b }}{{ $a }}{{ else }}{{ $a }} – {{ $b }}{{ end -}}

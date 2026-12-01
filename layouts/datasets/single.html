@@ -52,8 +52,8 @@
 		    {{ if $auto }}<br><small>Automated: statements made by a method that can be wrong individually and were not checked one by one.</small>{{ end }}
 		  </td></tr>
 		  {{ end }}
-		  {{ with $p.stable }}{{ with $states }}{{ with index . $p.stable }}{{ with .state }}
-		  <tr><th>Data state:</th><td>{{ $p := split . "/" }}{{ if eq (len $p) 2 }}{{ $a := substr (index $p 0) 0 4 }}{{ $b := substr (index $p 1) 0 4 }}{{ if eq $a $b }}{{ $a }}{{ else }}{{ $a }} – {{ $b }}{{ end }}{{ else }}{{ . }}{{ end }}<br><small>The dates of the sources the stable version rests on (export, dump, crawl, requests to an API).</small></td></tr>
+		  {{ with $p.stable }}{{ with $states }}{{ with index . $p.stable }}{{ $st := . }}{{ with .state }}
+		  <tr><th>Data state:</th><td><div class="jl-ds-head"><span class="jl-ds-years">{{ partial "datastate-years.html" . }}</span><div class="jl-ds-scale">{{ partial "datastate-mark.html" (dict "span" $st.span "label" . "cls" "jl-ds-mark-ds") }}<div class="jl-ds-ends"><span>2010</span><span>2030</span></div></div></div><small>The dates of the sources the stable version rests on (export, dump, crawl, requests to an API).</small></td></tr>
 		  {{ end }}{{ end }}{{ end }}{{ end }}
 		  {{ with $p.website }}
 		  <tr><th>Source:</th><td><a href="{{ . }}">{{ . }}</a></td></tr>
@@ -110,7 +110,7 @@
 		    </summary>
 		    {{ with $v.description }}<p class="mt-2">{{ . | markdownify }}</p>{{ end }}
 		    {{ $st := dict }}{{ with $states }}{{ with index . $v.version }}{{ $st = . }}{{ end }}{{ end }}
-		    {{ with $st.state }}<p class="mb-1"><b>Data state:</b> {{ replace . "/" " – " }}</p>{{ end }}
+		    {{ with $st.state }}<p class="mb-1"><b>Data state:</b> {{ partial "datastate-years.html" . }}</p>{{ end }}
 		    {{ range $st.notes }}<p class="mb-1 small">{{ if eq .use "iris" }}Reads version {{ .version }} of this dataset to keep its IRIs.{{ else }}Made from version {{ .version }} of this dataset; it rests on what that version rests on.{{ end }}</p>{{ end }}
 		    {{ with $st.bases }}
 		    {{ $ext := where . "input" "!=" nil }}{{ $ds := where . "dataset" "!=" nil }}

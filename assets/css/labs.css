@@ -667,3 +667,18 @@ a.news-image:hover img { transform: scale(1.03); }
   .jl-ds-minor { display: none; }
   .jl-ds th:nth-child(1) { width: 42%; }
 }
+/* data state in the head of a dataset and in the overview (0054): years as text, a bar on the scale 2010–2030 */
+.jl-ds-head { display: flex; align-items: center; gap: .75rem; }
+.jl-ds-head .jl-ds-years { white-space: nowrap; }
+.jl-ds-scale { flex: 0 1 12rem; min-width: 6rem; }
+.jl-ds-ends { display: flex; justify-content: space-between; font-size: .7rem; font-weight: normal; color: #6c757d; line-height: 1; }
+.jl-dsl th.jl-dsl-stable, .jl-dsl td.jl-dsl-stable { width: 7rem; white-space: nowrap; }
+.jl-dsl th.jl-dsl-stable { white-space: normal; }
+.jl-dsl td.jl-dsl-stable .jl-ds-track { margin-top: .35rem; }
+.jl-dsl-sub { font-weight: normal; font-size: .8rem; color: #6c757d; }
+.jl-dsl td.jl-dsl-stable .jl-ds-years { display: block; font-size: .8rem; color: #6c757d; }
+@media (max-width: 575.98px) {
+  .jl-dsl { table-layout: fixed; width: 100%; font-size: .9rem; }
+  .jl-dsl th, .jl-dsl td { padding: .5rem .3rem; overflow-wrap: anywhere; }
+  .jl-dsl th.jl-dsl-stable, .jl-dsl td.jl-dsl-stable { width: 5.6rem; font-size: .8rem; }
+}
