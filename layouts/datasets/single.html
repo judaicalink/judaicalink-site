@@ -115,18 +115,17 @@
 		    {{ with $st.bases }}
 		    {{ $ext := where . "input" "!=" nil }}{{ $ds := where . "dataset" "!=" nil }}
 		    <details class="mb-2"><summary>Rests on ({{ len . }})</summary>
-		    <div class="table-responsive"><table class="jl-ds">
-		      <thead><tr><th></th><th>Version</th><th class="jl-ds-axis"><span style="left:0">2010</span><span style="left:25%">2015</span><span style="left:50%">2020</span><span style="left:75%">2025</span><span style="left:100%">2030</span></th></tr></thead>
+		    <table class="jl-ds">
+		      <thead><tr><th></th><th class="jl-ds-vcol">Version</th><th class="jl-ds-axis"><span style="left:0">2010</span><span class="jl-ds-minor" style="left:25%">2015</span><span style="left:50%">2020</span><span class="jl-ds-minor" style="left:75%">2025</span><span style="left:100%">2030</span></th></tr></thead>
 		      <tbody>
-		      <tr class="jl-ds-self"><td>This version</td><td>{{ $v.version }}</td><td>{{ partial "datastate-mark.html" (dict "span" $st.span "label" $st.state "cls" "jl-ds-mark-self") }}</td></tr>
 		      {{ with $ext }}<tr class="jl-ds-group"><td colspan="3">External sources</td></tr>
-		      {{ range . }}<tr><td title="{{ .title }}">{{ .input }}</td><td></td><td>{{ partial "datastate-mark.html" (dict "span" .span "label" .date "cls" "jl-ds-mark-ext") }}</td></tr>
+		      {{ range . }}<tr><td title="{{ .title }}">{{ .input }}</td><td class="jl-ds-vcol"></td><td>{{ partial "datastate-mark.html" (dict "span" .span "label" .date "cls" "jl-ds-mark-ext") }}</td></tr>
 		      {{ end }}{{ end }}
 		      {{ with $ds }}<tr class="jl-ds-group"><td colspan="3">JudaicaLink datasets</td></tr>
-		      {{ range . }}<tr><td><a href="/datasets/{{ .dataset }}/" title="{{ .title }}">{{ .dataset }}</a></td><td>{{ .version }}</td><td>{{ partial "datastate-mark.html" (dict "span" .span "label" .state "cls" "jl-ds-mark-ds") }}</td></tr>
+		      {{ range . }}<tr><td><a href="/datasets/{{ .dataset }}/" title="{{ .title }}">{{ .dataset }}</a><span class="jl-ds-v">{{ .version }}</span></td><td class="jl-ds-vcol">{{ .version }}</td><td>{{ partial "datastate-mark.html" (dict "span" .span "label" .state "cls" "jl-ds-mark-ds") }}</td></tr>
 		      {{ end }}{{ end }}
 		      </tbody>
-		    </table></div>
+		    </table>
 		    </details>
 		    {{ end }}
 		    <div class="table-responsive">
