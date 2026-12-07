@@ -37,9 +37,9 @@ The move was not a copy. The service was rebuilt to fit the portal:
 - **Data ingestion was consolidated.** The portal loads the published versions of
   [judaicalink-data](#how-the-data-is-made-and-curated) with one command and builds the search
   indices from them; the former loaders and the background tasks that controlled them were removed.
-- **Entity pages replaced the former Linked Data frontend** (December 2026). The data pages show
-  for every entity what each source says about it, with its identifiers and history, and every
-  URI resolves, including those with capital letters.
+- **Entity pages replaced the former Linked Data frontend** (December 2026). The data pages bring
+  together for every entity what each source says about it, with its identifiers in the
+  authority files.
 - **`data.judaicalink.org` now resolves to Frankfurt.** Entity URIs keep working and serve
   HTML, RDF/XML, Turtle or JSON-LD through content negotiation, so references stored in other
   applications remain valid.
