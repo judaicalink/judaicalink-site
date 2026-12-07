@@ -62,6 +62,10 @@ Open Data. New developments can be tried on
 
 ## How the data is made and curated
 
+<div class="curation">
+<div class="curation-inner">
+<div class="curation-text">
+
 All data of JudaicaLink is made in one open repository,
 [judaicalink-data](https://github.com/judaicalink/judaicalink-data): the generator of every
 dataset, the [catalogue](/datasets/) and every published version with its history. Anyone can
@@ -69,10 +73,6 @@ see how a dataset was made and how it changed. Frankfurt and Mannheim both contr
 with new datasets and with improved or updated versions of existing ones. A published version
 never changes: a fix is a new version or a correction dataset. The portal and
 mannheim.judaicalink.org both load the published versions.
-
-<div class="curation">
-<div class="curation-inner">
-<div class="curation-text">
 
 Curation happens on four levels:
 

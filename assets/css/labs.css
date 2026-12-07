@@ -692,5 +692,5 @@ a.news-image:hover img { transform: scale(1.03); }
 @container (min-width: 660px) {
   .curation-inner { flex-direction: row; align-items: flex-start; }
   .curation-text { flex: 1 1 0; min-width: 0; }
-  .curation-figure { flex: 0 0 min(410px, 48%); margin: 0; }
+  .curation-figure { flex: 0 0 min(410px, 50%); margin: 0; }
 }
