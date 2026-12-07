@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 612" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
   <title id="t">How the data of JudaicaLink is made and curated</title>
   <desc id="d">Frankfurt and Mannheim both contribute to the repository judaicalink-data, which holds the generators, the catalogue and the history of every dataset. Curation happens on four levels: new datasets, improved generators, routine updates and corrections. The published versions go to the FID portal in Frankfurt, the production service, and to mannheim.judaicalink.org, the development platform. Users report issues on the data pages; their feedback is reviewed as corrections.</desc>
   <defs>
@@ -10,95 +10,87 @@
     .box { fill: #ffffff; stroke: #004284; stroke-width: 1.5; }
     .repo { fill: #eef1f5; stroke: #004284; stroke-width: 2; }
     .row { fill: #ffffff; stroke: #d3dae3; stroke-width: 1; }
-    .h { font-size: 17px; font-weight: 700; fill: #004284; }
-    .t { font-size: 15px; font-weight: 700; fill: #212529; }
-    .s { font-size: 13.5px; fill: #495057; }
-    .c { font-size: 13px; fill: #6c757d; }
+    .h { font-size: 16px; font-weight: 700; fill: #004284; }
+    .t { font-size: 14px; font-weight: 700; fill: #212529; }
+    .s { font-size: 12.5px; fill: #495057; }
+    .c { font-size: 12px; fill: #6c757d; }
     .num { fill: #004284; }
-    .numt { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .numt { font-size: 13px; font-weight: 700; fill: #ffffff; }
     .lead { fill: #004284; }
-    .leadt { font-size: 12.5px; fill: #ffffff; }
+    .leadt { font-size: 12px; fill: #ffffff; }
     .adv { fill: #ffffff; stroke: #004284; stroke-width: 1; }
-    .advt { font-size: 12.5px; fill: #004284; }
+    .advt { font-size: 12px; fill: #004284; }
     .arrow { stroke: #004284; stroke-width: 1.5; fill: none; marker-end: url(#a); }
   </style>
 
   <!-- Contributors -->
-  <rect class="box" x="40" y="14" width="230" height="58" rx="6"/>
-  <text class="t" x="155" y="39" text-anchor="middle">FID Jewish Studies</text>
-  <text class="s" x="155" y="59" text-anchor="middle">Frankfurt</text>
-  <rect class="box" x="330" y="14" width="230" height="58" rx="6"/>
-  <text class="t" x="445" y="39" text-anchor="middle">TH Mannheim</text>
-  <text class="s" x="445" y="59" text-anchor="middle">Mannheim</text>
-  <path class="arrow" d="M155,72 L155,108"/>
-  <path class="arrow" d="M445,72 L445,108"/>
-  <text class="c" x="300" y="95" text-anchor="middle">contribute</text>
+  <rect class="box" x="10" y="8" width="180" height="50" rx="6"/>
+  <text class="t" x="100" y="30" text-anchor="middle">FID Jewish Studies</text>
+  <text class="s" x="100" y="48" text-anchor="middle">Frankfurt</text>
+  <rect class="box" x="210" y="8" width="180" height="50" rx="6"/>
+  <text class="t" x="300" y="30" text-anchor="middle">TH Mannheim</text>
+  <text class="s" x="300" y="48" text-anchor="middle">Mannheim</text>
+  <path class="arrow" d="M100,58 L100,84"/>
+  <path class="arrow" d="M300,58 L300,84"/>
+  <text class="c" x="200" y="77" text-anchor="middle">contribute</text>
 
   <!-- The repository -->
-  <rect class="repo" x="20" y="110" width="560" height="430" rx="8"/>
-  <text class="h" x="300" y="140" text-anchor="middle">judaicalink-data</text>
-  <text class="s" x="300" y="161" text-anchor="middle">generators, catalogue and history of every dataset, open on GitHub</text>
+  <rect class="repo" x="4" y="86" width="392" height="336" rx="8"/>
+  <text class="h" x="200" y="112" text-anchor="middle">judaicalink-data</text>
+  <text class="s" x="200" y="131" text-anchor="middle">generators, catalogue, history; open on GitHub</text>
 
   <!-- 1 -->
-  <rect class="row" x="36" y="178" width="528" height="80" rx="6"/>
-  <circle class="num" cx="60" cy="202" r="13"/><text class="numt" x="60" y="207" text-anchor="middle">1</text>
-  <text class="t" x="84" y="207">New datasets</text>
-  <text class="s" x="84" y="230">A new generator for a new source</text>
-  <text class="s" x="84" y="248">and its first version.</text>
-  <rect class="lead" x="440" y="188" width="112" height="24" rx="12"/><text class="leadt" x="496" y="204.5" text-anchor="middle">Technical</text>
-  <rect class="adv" x="440" y="218" width="112" height="24" rx="12"/><text class="advt" x="496" y="234.5" text-anchor="middle">Domain experts</text>
+  <rect class="row" x="16" y="144" width="368" height="60" rx="6"/>
+  <circle class="num" cx="38" cy="174" r="12"/><text class="numt" x="38" y="178.5" text-anchor="middle">1</text>
+  <text class="t" x="58" y="179">New datasets</text>
+  <rect class="lead" x="268" y="150" width="108" height="22" rx="11"/><text class="leadt" x="322" y="165" text-anchor="middle">Technical</text>
+  <rect class="adv" x="268" y="176" width="108" height="22" rx="11"/><text class="advt" x="322" y="191" text-anchor="middle">Domain experts</text>
 
   <!-- 2 -->
-  <rect class="row" x="36" y="266" width="528" height="80" rx="6"/>
-  <circle class="num" cx="60" cy="290" r="13"/><text class="numt" x="60" y="295" text-anchor="middle">2</text>
-  <text class="t" x="84" y="295">Improved generators</text>
-  <text class="s" x="84" y="318">When a source changes or an issue</text>
-  <text class="s" x="84" y="336">is found.</text>
-  <rect class="lead" x="440" y="276" width="112" height="24" rx="12"/><text class="leadt" x="496" y="292.5" text-anchor="middle">Technical</text>
-  <rect class="adv" x="440" y="306" width="112" height="24" rx="12"/><text class="advt" x="496" y="322.5" text-anchor="middle">Domain experts</text>
+  <rect class="row" x="16" y="212" width="368" height="60" rx="6"/>
+  <circle class="num" cx="38" cy="242" r="12"/><text class="numt" x="38" y="246.5" text-anchor="middle">2</text>
+  <text class="t" x="58" y="247">Improved generators</text>
+  <rect class="lead" x="268" y="218" width="108" height="22" rx="11"/><text class="leadt" x="322" y="233" text-anchor="middle">Technical</text>
+  <rect class="adv" x="268" y="244" width="108" height="22" rx="11"/><text class="advt" x="322" y="259" text-anchor="middle">Domain experts</text>
 
   <!-- 3 -->
-  <rect class="row" x="36" y="354" width="528" height="80" rx="6"/>
-  <circle class="num" cx="60" cy="378" r="13"/><text class="numt" x="60" y="383" text-anchor="middle">3</text>
-  <text class="t" x="84" y="383">Routine updates</text>
-  <text class="s" x="84" y="406">A new version from the source,</text>
-  <text class="s" x="84" y="424">watched for problems.</text>
-  <rect class="lead" x="440" y="364" width="112" height="24" rx="12"/><text class="leadt" x="496" y="380.5" text-anchor="middle">Technical</text>
-  <rect class="lead" x="440" y="394" width="112" height="24" rx="12"/><text class="leadt" x="496" y="410.5" text-anchor="middle">Domain experts</text>
+  <rect class="row" x="16" y="280" width="368" height="60" rx="6"/>
+  <circle class="num" cx="38" cy="310" r="12"/><text class="numt" x="38" y="314.5" text-anchor="middle">3</text>
+  <text class="t" x="58" y="315">Routine updates</text>
+  <rect class="lead" x="268" y="286" width="108" height="22" rx="11"/><text class="leadt" x="322" y="301" text-anchor="middle">Technical</text>
+  <rect class="lead" x="268" y="312" width="108" height="22" rx="11"/><text class="leadt" x="322" y="327" text-anchor="middle">Domain experts</text>
 
   <!-- 4 -->
-  <rect class="row" x="36" y="442" width="528" height="80" rx="6"/>
-  <circle class="num" cx="60" cy="466" r="13"/><text class="numt" x="60" y="471" text-anchor="middle">4</text>
-  <text class="t" x="84" y="471">Corrections</text>
-  <text class="s" x="84" y="494">Feedback reviewed: a systematic issue</text>
-  <text class="s" x="84" y="512">or a single statement?</text>
-  <rect class="adv" x="440" y="452" width="112" height="24" rx="12"/><text class="advt" x="496" y="468.5" text-anchor="middle">Technical</text>
-  <rect class="lead" x="440" y="482" width="112" height="24" rx="12"/><text class="leadt" x="496" y="498.5" text-anchor="middle">Domain experts</text>
+  <rect class="row" x="16" y="348" width="368" height="60" rx="6"/>
+  <circle class="num" cx="38" cy="378" r="12"/><text class="numt" x="38" y="382.5" text-anchor="middle">4</text>
+  <text class="t" x="58" y="383">Corrections</text>
+  <rect class="adv" x="268" y="354" width="108" height="22" rx="11"/><text class="advt" x="322" y="369" text-anchor="middle">Technical</text>
+  <rect class="lead" x="268" y="380" width="108" height="22" rx="11"/><text class="leadt" x="322" y="395" text-anchor="middle">Domain experts</text>
 
   <!-- Published versions -->
-  <path class="arrow" d="M155,540 L155,576"/>
-  <path class="arrow" d="M445,540 L445,576"/>
-  <text class="c" x="300" y="563" text-anchor="middle">published versions</text>
-  <rect class="box" x="40" y="578" width="230" height="58" rx="6"/>
-  <text class="t" x="155" y="603" text-anchor="middle">FID portal</text>
-  <text class="s" x="155" y="623" text-anchor="middle">the service, Frankfurt</text>
-  <rect class="box" x="330" y="578" width="230" height="58" rx="6"/>
-  <text class="t" x="445" y="603" text-anchor="middle">mannheim.judaicalink.org</text>
-  <text class="s" x="445" y="623" text-anchor="middle">development, showcases</text>
+  <path class="arrow" d="M100,422 L100,448"/>
+  <path class="arrow" d="M300,422 L300,448"/>
+  <text class="c" x="200" y="440" text-anchor="middle">published versions</text>
+  <rect class="box" x="10" y="450" width="180" height="50" rx="6"/>
+  <text class="t" x="100" y="472" text-anchor="middle">FID portal</text>
+  <text class="s" x="100" y="490" text-anchor="middle">the service, Frankfurt</text>
+  <rect class="box" x="210" y="450" width="180" height="50" rx="6"/>
+  <text class="t" x="300" y="472" text-anchor="middle" style="font-size:12.5px">mannheim.judaicalink.org</text>
+  <text class="s" x="300" y="490" text-anchor="middle">development, showcases</text>
 
   <!-- Users and feedback -->
-  <path class="arrow" d="M155,636 L232,690"/>
-  <path class="arrow" d="M445,636 L368,690"/>
-  <text class="c" x="300" y="666" text-anchor="middle">use</text>
-  <rect class="box" x="185" y="692" width="230" height="58" rx="6"/>
-  <text class="t" x="300" y="717" text-anchor="middle">Users</text>
-  <text class="s" x="300" y="737" text-anchor="middle">feedback on the data pages</text>
-  <path class="arrow" d="M415,721 L592,721 L592,482 L566,482"/>
-  <text class="c" x="500" y="713" text-anchor="middle">issues</text>
+  <path class="arrow" d="M100,500 L160,526"/>
+  <path class="arrow" d="M300,500 L240,526"/>
+  <text class="c" x="200" y="516" text-anchor="middle">use</text>
+  <rect class="box" x="110" y="528" width="180" height="50" rx="6"/>
+  <text class="t" x="200" y="550" text-anchor="middle">Users</text>
+  <text class="s" x="200" y="568" text-anchor="middle">feedback on the data pages</text>
+  <path class="arrow" d="M290,553 L403,553 L403,378 L386,378"/>
+  <text class="c" x="346" y="545" text-anchor="middle">issues</text>
 
   <!-- Legend -->
-  <rect class="lead" x="110" y="772" width="34" height="16" rx="8"/>
-  <text class="c" x="152" y="785">does the work</text>
-  <rect class="adv" x="290" y="772" width="34" height="16" rx="8"/>
-  <text class="c" x="332" y="785">advises, often starts it</text>
+  <rect class="lead" x="30" y="592" width="30" height="14" rx="7"/>
+  <text class="c" x="66" y="604">does the work</text>
+  <rect class="adv" x="190" y="592" width="30" height="14" rx="7"/>
+  <text class="c" x="226" y="604">advises, often starts it</text>
 </svg>

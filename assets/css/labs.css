@@ -683,3 +683,14 @@ a.news-image:hover img { transform: scale(1.03); }
   .jl-dsl th, .jl-dsl td { padding: .5rem .3rem; overflow-wrap: anywhere; }
   .jl-dsl th.jl-dsl-stable, .jl-dsl td.jl-dsl-stable { width: 5.6rem; font-size: .8rem; }
 }
+
+/* /production/: the four levels of curation beside their graphic when the column is wide enough, else below */
+.curation { container-type: inline-size; }
+.curation-inner { display: flex; flex-direction: column; gap: 1.5rem; }
+.curation-figure { margin: 0 auto 1rem; width: 100%; max-width: 410px; }
+.curation-figure img { width: 100%; height: auto; }
+@container (min-width: 660px) {
+  .curation-inner { flex-direction: row; align-items: flex-start; }
+  .curation-text { flex: 1 1 0; min-width: 0; }
+  .curation-figure { flex: 0 0 min(410px, 48%); margin: 0; }
+}

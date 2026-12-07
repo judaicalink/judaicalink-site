@@ -70,9 +70,9 @@ with new datasets and with improved or updated versions of existing ones. A publ
 never changes: a fix is a new version or a correction dataset. The portal and
 mannheim.judaicalink.org both load the published versions.
 
-<figure class="my-4">
-<img src="/img/curation.svg" width="600" height="800" style="width:100%;height:auto" alt="How the data of JudaicaLink is made and curated: Frankfurt and Mannheim contribute to judaicalink-data, where curation happens on four levels; the published versions go to the FID portal and to mannheim.judaicalink.org; users report issues, which are reviewed as corrections.">
-</figure>
+<div class="curation">
+<div class="curation-inner">
+<div class="curation-text">
 
 Curation happens on four levels:
 
@@ -90,6 +90,13 @@ Curation happens on four levels:
 
 Users report issues directly on the data pages of the portal, in the public
 [issue tracker of judaicalink-data](https://github.com/judaicalink/judaicalink-data/issues).
+
+</div>
+<figure class="curation-figure">
+<img src="/img/curation.svg" width="410" height="612" alt="How the data of JudaicaLink is made and curated: Frankfurt and Mannheim contribute to judaicalink-data, where curation happens on four levels; the published versions go to the FID portal and to mannheim.judaicalink.org; users report issues, which are reviewed as corrections.">
+</figure>
+</div>
+</div>
 
 ## The systems
 
