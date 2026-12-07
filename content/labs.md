@@ -34,9 +34,13 @@ The background of the move is described under [JudaicaLink in production](/produ
 | SPARQL endpoint | [SPARQL](https://www.jewishstudies.de/en/judaicalink/sparql/) |
 | REST API | [Swagger UI](https://www.jewishstudies.de/en/judaicalink/api/swagger/) |
 | Entity URIs (`data.judaicalink.org/data/…`) | resolve to the portal automatically, including content negotiation |
-| Contact, reporting data errors | [About us](/about-us/) |
+| Reporting data errors | "Feedback on this data" on the data pages of the portal, in the [issue tracker of judaicalink-data](https://github.com/judaicalink/judaicalink-data/issues) |
+| Contact | [About us](/about-us/) |
 
 ## What happens to Labs
 
-Most of what was available on labs is now in production and from a user's perspective it does not make sense to have two entry points into JudaicaLink. We plan to reduce labs back to what it was in the beginning: a minimal showcase for new developments around JudaicaLink. 
-
+Everything that was available on labs is now in production, and from a user's perspective two
+entry points into JudaicaLink do not make sense. `labs.judaicalink.org` therefore forwards to
+this page. New developments around JudaicaLink are shown on
+[mannheim.judaicalink.org](https://mannheim.judaicalink.org/), the development platform of the
+Mannheim project, where showcases can be tried before they move into the portal.

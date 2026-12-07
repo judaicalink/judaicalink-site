@@ -1,7 +1,7 @@
 ---
 title: "JudaicaLink in production"
-description: "JudaicaLink is operated in the portal of the FID Jewish Studies in Frankfurt. This page describes the move and how development in Mannheim and operation in Frankfurt relate."
-keywords: ["production", "frankfurt", "portal", "migration", "infrastructure"]
+description: "JudaicaLink is operated in the portal of the FID Jewish Studies in Frankfurt. This page describes the move, how development in Mannheim and operation in Frankfurt relate, and how the data is made and curated."
+keywords: ["production", "frankfurt", "portal", "migration", "infrastructure", "curation", "judaicalink-data"]
 ---
 
 # JudaicaLink in production
@@ -34,9 +34,12 @@ The move was not a copy. The service was rebuilt to fit the portal:
   All indices were rebuilt, and data structures and source code were adapted.
 - The service was **containerized**, again already in Mannheim ahead of the move, to make
   deployment simpler and more flexible than the previous server setup allowed.
-- **Data ingestion was consolidated.** The Django applications that control loading and
-  indexing datasets were cleaned up and brought together, so that fewer, clearer components
-  do the job.
+- **Data ingestion was consolidated.** The portal loads the published versions of
+  [judaicalink-data](#how-the-data-is-made-and-curated) with one command and builds the search
+  indices from them; the former loaders and the background tasks that controlled them were removed.
+- **Entity pages replaced the former Linked Data frontend** (December 2026). The data pages show
+  for every entity what each source says about it, with its identifiers and history, and every
+  URI resolves, including those with capital letters.
 - **`data.judaicalink.org` now resolves to Frankfurt.** Entity URIs keep working and serve
   HTML, RDF/XML, Turtle or JSON-LD through content negotiation, so references stored in other
   applications remain valid.
@@ -45,28 +48,60 @@ The move was not a copy. The service was rebuilt to fit the portal:
 
 ## Who does what now
 
-**Frankfurt runs the service.** Operation, data curation, the dataset catalogue and user
-support are with the FID. The
-[dataset documentation](https://www.jewishstudies.de/en/judaicalink/datasets/) is maintained
-there, and that is where additions and corrections belong. For questions about the content
-of JudaicaLink or about the service itself, the
-[FID team in Frankfurt](/about-us/#the-fid-team-in-frankfurt) are the people to ask.
+**Frankfurt runs the service.** Operation and user support are with the FID, and the
+[dataset catalogue in the portal](https://www.jewishstudies.de/en/judaicalink/datasets/)
+describes what is in production. For questions about the content of JudaicaLink or about the
+service itself, the [FID team in Frankfurt](/about-us/#the-fid-team-in-frankfurt) are the
+people to ask.
 
 **Mannheim develops.** This is where work continues on the knowledge graph itself: the data
-model and ontology, provenance of individual statements using RDF-star, the planned
+model and ontology, the entity pages, the provenance of individual statements, the
 integration with Wikidata, and the processes that turn heterogeneous source data into Linked
-Open Data. What proves itself here moves into the portal.
+Open Data. New developments can be tried on
+[mannheim.judaicalink.org](https://mannheim.judaicalink.org/) before they move into the portal.
 
-## The older systems
+## How the data is made and curated
 
-Three systems were in use during development. Only this website remains in Mannheim:
+All data of JudaicaLink is made in one open repository,
+[judaicalink-data](https://github.com/judaicalink/judaicalink-data): the generator of every
+dataset, the [catalogue](/datasets/) and every published version with its history. Anyone can
+see how a dataset was made and how it changed. Frankfurt and Mannheim both contribute to it,
+with new datasets and with improved or updated versions of existing ones. A published version
+never changes: a fix is a new version or a correction dataset. The portal and
+mannheim.judaicalink.org both load the published versions.
 
-| Address | What it was | Status |
+<figure class="my-4">
+<img src="/img/curation.svg" width="600" height="800" style="width:100%;height:auto" alt="How the data of JudaicaLink is made and curated: Frankfurt and Mannheim contribute to judaicalink-data, where curation happens on four levels; the published versions go to the FID portal and to mannheim.judaicalink.org; users report issues, which are reviewed as corrections.">
+</figure>
+
+Curation happens on four levels:
+
+1. **New datasets.** A new source gets a generator of its own. This is mostly technical work,
+   with advice from domain experts on what the source means and what matters in it.
+2. **Improved generators.** An existing process is adjusted, because the representation of
+   its source changed or because an issue was found. This is technical work too, usually
+   started by a domain expert, by a change of the source, or by issues that users reported.
+3. **Routine updates.** A dataset is generated again from the current state of its source.
+   This is simple, but every new version needs to be watched for problems; technical staff and
+   domain experts alike do it.
+4. **Corrections.** Feedback from users is reviewed: is it a systematic issue, which goes back
+   to the generator (level 2), or an issue with a single statement, which goes into a
+   correction dataset? This needs domain experts, with advice from technical staff.
+
+Users report issues directly on the data pages of the portal, in the public
+[issue tracker of judaicalink-data](https://github.com/judaicalink/judaicalink-data/issues).
+
+## The systems
+
+During development, JudaicaLink was spread over several subdomains and servers. This was
+always the reason for the distribution: we want to keep the entry points stable, but systems
+should be able to move.
+
+| Address | What it is | Status |
 |---|---|---|
-| `web.judaicalink.org` | this website, the project site | active |
+| `web.judaicalink.org` | this website, the project site | active, Mannheim |
 | `data.judaicalink.org` | Linked Data delivery | migrated to Frankfurt |
-| `labs.judaicalink.org` | where JudaicaLink itself ran during development | [being retired](/labs/) |
+| `mannheim.judaicalink.org` | the development platform: newer versions of the data, showcases | active, Mannheim |
+| `archive.judaicalink.org` | the published versions of the data (dumps) | active, Mannheim |
+| `labs.judaicalink.org` | where JudaicaLink itself ran during development | [retired](/labs/) |
 | `search.judaicalink.org` | Search backend | migrated to Frankfurt, now part of the API |
-
-
-By the way, this was always the reason for the distribution of the JudaicaLink service across different subdomains and servers. We want to keep the entry point stable, but systems should be able to move.
