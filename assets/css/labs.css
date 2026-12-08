@@ -260,6 +260,16 @@ margin-top: -30px;}
     border-color: #004284;
     text-decoration: none;
 }
+/* Schaltflächen unten rechts: Neustart (sobald die Animation beim Logo angehalten hat) und der Link zum Atlas */
+.title-animation-actions {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    display: flex;
+    gap: 6px;
+}
+.title-animation-actions .title-animation-link { position: static; cursor: pointer; font-family: inherit; }
+.title-animation-actions [hidden] { display: none; }
 /*--------war davor in search.css---------*/
 .hit {
 	margin-bottom: 10px;

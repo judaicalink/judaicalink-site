@@ -1,6 +1,8 @@
 /* The title animation of web.judaicalink.org: the people, organisations and publications of JudaicaLink appear on
    the map decade by decade, from the data of the Atlas; then the logo. Before it starts again, the map dives into
-   the Dead Sea beside Jerusalem until all is white, and the logo fades out. Plain canvas, no library, no requests but the data file. */
+   the Dead Sea beside Jerusalem until all is white, and the logo fades out. Plain canvas, no library, no requests but the data file.
+   With data-loop="false" the animation stops when the logo is fully shown and sends the event titleanimation:end; the
+   event titleanimation:restart on the canvas starts it again (as in the copy in the FID portal). */
 (function () {
   "use strict";
   const W0 = 256;
@@ -221,10 +223,17 @@
       return true;
     }
 
-    let running = false, raf = 0, t0 = null, visible = false;
+    let running = false, raf = 0, t0 = null, visible = false, done = false;
+    const END = GROW + LOGO_AT + LOGO_IN;  // the logo fully shown: the end, if the animation does not loop
     function frame(now) {
       if (t0 === null) t0 = now;
-      if (!step((now - t0) / 1000)) { reset(); t0 = now; step(0); }
+      const t = (now - t0) / 1000;
+      if (!loop && t >= END) {
+        step(END); halt(); done = true;
+        cv.dispatchEvent(new CustomEvent("titleanimation:end", { bubbles: true }));
+        return;
+      }
+      if (!step(t)) { reset(); t0 = now; step(0); }
       if (running) raf = requestAnimationFrame(frame);
     }
     function full(logo) {
@@ -234,6 +243,7 @@
     const still = window.matchMedia("(prefers-reduced-motion: reduce)");
     function run() {
       if (still.matches) { full(1); return; }  // no motion: the full map with the logo
+      if (done) { full(1); return; }  // stopped at its end: stays there
       if (!running) { running = true; t0 = null; reset(); raf = requestAnimationFrame(frame); }
     }
     colours(); resize(); reset();
@@ -248,6 +258,7 @@
       if (visible) run(); else halt();
     }).observe(cv);
     window.addEventListener("resize", () => { resize(); if (!running && visible) run(); });
+    cv.addEventListener("titleanimation:restart", () => { done = false; halt(); if (visible) run(); });
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", colours);
     still.addEventListener("change", () => { halt(); run(); });
   }
