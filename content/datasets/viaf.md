@@ -6,7 +6,7 @@ date = "2026-10-18"
 website = "https://viaf.org/en/viaf/data"
 example = "http://data.judaicalink.org/data/viaf/54984961"
 kind = "authority"
-stable = "2026-11-26"
+stable = "2026-12-09"
 method = ["converted"]
 namespaces = ["viaf"]
 
@@ -22,6 +22,30 @@ attribution = "VIAF (Virtual International Authority File), OCLC"
 [generator]
 repo = "https://github.com/judaicalink/judaicalink-data"
 path = "generators/viaf"
+
+[[versions]]
+version = "2026-12-09"
+issued = "2026-12-09"
+author = "Kai Eckert"
+commit = "92039884e36dbc2b7fb6107e1f0385da27ce4306"
+description = "The preferred names also from schema:name, which about half the clusters of the dump use instead of skos:prefLabel."
+
+  [[versions.files]]
+  path = "viaf-selection.tsv.gz"
+  bytes = 2374584
+  sha256 = "be40f3ce38af09622622eed3530c2911274cdef57696581356be60975938397a"
+
+  [[versions.files]]
+  path = "viaf.ttl.gz"
+  bytes = 26958151
+  sha256 = "9d724a453a4a33aeafdb0eafdd28d85d6b2250fd678e8e39eb04dc87b1c10cec"
+  triples = 3649566
+
+  [[versions.files]]
+  path = "viaf-meta.ttl.gz"
+  bytes = 2909
+  sha256 = "af966fc630f405cb50f9598a7a7356ca8645c342f46f2f589b6344870d204d1f"
+  triples = 97
 
 [[versions]]
 version = "2026-11-26"
@@ -117,6 +141,12 @@ description = "Made in the cascade of the authority datasets of 2026-10-19 (deci
   bytes = 2843
   sha256 = "f900c0c28765face6e9bb05aa26825989f233b298a6bd4266ad61db77a0e5fb4"
   triples = 97
+
+[[changelog]]
+date = "2026-12-09"
+version = "2026-12-09"
+author = "Kai Eckert"
+text = "Preferred names also from schema:name: before, 109,986 of 214,460 clusters had no name, now 9."
 
 [[changelog]]
 date = "2026-11-26"
