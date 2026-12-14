@@ -271,7 +271,7 @@ falsche Messungen.
 
 Die Seite nutzt ein eigenes Layout: `layouts/_default/about.html`, angezogen ueber
 `layout: "about"` im Frontmatter von `content/about-us.md`. Links steht der Fliesstext
-(Vision, dann Team mit Mannheim, Founder, ehemalige Mitglieder), rechts das Panel mit den
+(Vision, dann Team mit Mannheim, darin auch Dov Winer, und ehemalige Mitglieder), rechts das Panel mit den
 Frankfurter Ansprechpartnern aus `layouts/partials/team-frankfurt.html`.
 
 Das **FID-Team in Frankfurt** steht dort, weil es Kontaktangaben sind und kein Fliesstext:

@@ -52,22 +52,18 @@ or want to contribute to knowledge graph research.
 <h3>Kai Eckert</h3>
 </a>
 <h5>Project Lead &amp; Co-Founder</h5>
-<p>Mannheim Technical University</p>
+<p>As a postdoctoral researcher responsible for data integration in the DM2E project, Kai Eckert developed the first version of JudaicaLink, and still maintains it today as Professor for Artificial Intelligence at Mannheim Technical University.</p>
 <p><a href="https://www.kaiec.de/people/kai-eckert/">Website, Contact</a></p>
 </div>
 
-</div>
-
-## Founder
-
-<div class="row">
 <div class="col-6 col-sm-6 col-md-6 people">
 <img src="/img/dov_winer.jpg" class="rounded-circle people_image" alt="Dov Winer">
 <h3>Dov Winer</h3>
-<h5>Founder</h5>
+<h5>Consultant &amp; Co-Founder</h5>
 <p>Dov Winer originally formulated the idea of a knowledge graph for Jewish Studies as a data foundation for the DM2E project. He established the early contacts to the institutions
 whose reference works form the basis of the knowledge graph.</p>
 </div>
+
 </div>
 
 ## Former members
