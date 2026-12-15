@@ -42,7 +42,7 @@ Historisch gab es vier Systeme. Wer hier etwas ändert, sollte wissen, was wo l�
 | Host | Was | Betrieb | Status |
 |---|---|---|---|
 | `web.judaicalink.org` | diese Hugo-Seite | Mannheim, 141.19.143.18 | aktiv, auf Langzeitbetrieb ausgelegt |
-| `data.judaicalink.org` | LOD-Auslieferung über pubby-django (seit jeher die Django-App dafür, kein Ablösungs-Ereignis) | **Frankfurt, 141.2.140.18** | migriert, DNS umgestellt |
+| `data.judaicalink.org` | LOD-Auslieferung: zuerst das Java-Pubby (`judaicalink-pubby`), dann pubby-django (geschrieben 2020), seit dem Update von Dezember 2026 die eigenen Datenseiten des Portals (`dataviews`; News „Farewell to Pubby“) | **Frankfurt, 141.2.140.18** | migriert, DNS umgestellt |
 | `labs.judaicalink.org` | Django-Anwendungen: die tatsächliche Produktivplattform für JudaicaLink bis zur Migration (Ingestion, Backend-Indexsteuerung, Frontend-Suche) | Mannheim, 141.19.143.18 | Abschaltung vorgesehen, zeitweise 502 |
 | `search.judaicalink.org` | ElasticSearch-Backend der alten Suche | Mannheim, 141.19.143.18 | defekt, Abschaltung vorgesehen |
 
@@ -213,8 +213,13 @@ aus der Fußzeile, nicht aus dem Menü.
 
 `content/production.md` beschreibt den Umzug nach Frankfurt und die Rollenteilung zwischen
 Entwicklung in Mannheim und Betrieb in Frankfurt. Das ist die Seite, auf die bei Fragen zum
-Produktivbetrieb verwiesen wird. `content/labs.md` fängt alte Labs-Links ab und ordnet die
-früheren Funktionen den heutigen Angeboten zu.
+Produktivbetrieb verwiesen wird. Seit Dezember 2026 ist sie keine einmalige Beschreibung des Umzugs mehr, sondern
+ein laufend gepflegter Bericht: was es in Frankfurt gibt und wo es von dem abweicht, was Mannheim anbietet. Bei jedem
+Update im Portal mitpflegen (mit Link auf die News, wo es eine gibt); keine Jahreszahl des Umzugs und keine Aufzählung,
+was genau zum Umzug gehörte. Die Seite soll irgendwann so umgebaut werden, dass sie diese Rolle auch in Aufbau und
+Überschriften zeigt ("Why the move", "What changed technically" sind noch Umzugsberichte).
+
+`content/labs.md` fängt alte Labs-Links ab und ordnet die früheren Funktionen den heutigen Angeboten zu.
 
 ## Fallstricke
 

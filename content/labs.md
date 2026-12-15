@@ -33,6 +33,7 @@ The background of the move is described under [JudaicaLink in production](/produ
 | Datasets and dumps | [Dataset catalogue](https://www.jewishstudies.de/en/judaicalink/datasets/) |
 | SPARQL endpoint | [SPARQL](https://www.jewishstudies.de/en/judaicalink/sparql/) |
 | REST API | [Swagger UI](https://www.jewishstudies.de/en/judaicalink/api/swagger/) |
+| Showcases and new developments | [mannheim.judaicalink.org](https://mannheim.judaicalink.org/showcases/) |
 | Entity URIs (`data.judaicalink.org/data/…`) | resolve to the portal automatically, including content negotiation |
 | Reporting data errors | "Feedback on this data" on the data pages of the portal, in the [issue tracker of judaicalink-data](https://github.com/judaicalink/judaicalink-data/issues) |
 | Contact | [About us](/about-us/) |

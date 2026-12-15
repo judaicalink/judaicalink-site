@@ -20,7 +20,7 @@ Main.
 While JudaicaLink originally was a stand-alone Linked Data project, it became clear that the knowledge graph ultimately should be integral part of the FID services and run in Frankfurt to ensure long-term availability and to facilitate further applications and developments built on top of JudaicaLink within the FID portal. JudaicaLink within the FID portal allows a closer integration with the subject catalogue, the repository and the authority data work of the FID.
 
 Moving JudaicaLink into the FID portal was therefore part of the mission of the since third DFG
-funding phase (2023 - 2025). This phase actually saw two migrations: first, in 2023, JudaicaLink moved from Stuttgart Media University to Mannheim Technical University. Then, in 2025, the actual migration to Frankfurt happened in close coordination with the development of the FID portal.
+funding phase (2023 - 2025). This phase actually saw two migrations: first, in 2023, JudaicaLink moved from Stuttgart Media University to Mannheim Technical University. Then the actual migration to Frankfurt followed, in close coordination with the development of the FID portal.
 
 
 ## What changed technically
@@ -37,14 +37,15 @@ The move was not a copy. The service was rebuilt to fit the portal:
 - **Data ingestion was consolidated.** The portal loads the published versions of
   [judaicalink-data](#how-the-data-is-made-and-curated) with one command and builds the search
   indices from them; the former loaders and the background tasks that controlled them were removed.
-- **Entity pages replaced the former Linked Data frontend** (December 2026). The data pages bring
-  together for every entity what each source says about it, with its identifiers in the
-  authority files.
+- **New data pages replaced Pubby**, the Linked Data frontend that JudaicaLink had used from its
+  beginning ([Farewell to Pubby](/news/farewell-to-pubby/)). They are made for the portal and
+  for the entity pages, which bring together for every entity what each source says about it,
+  with its identifiers in the authority files.
 - **`data.judaicalink.org` now resolves to Frankfurt.** Entity URIs keep working and serve
   HTML, RDF/XML, Turtle or JSON-LD through content negotiation, so references stored in other
   applications remain valid.
-- **Dumps and the BEACON file** are delivered from Frankfurt. The German National Library
-  receives its updates for EntityFacts from there.
+- **Dumps and the BEACON file** are delivered from Frankfurt. JudaicaLink is integrated with
+  the GND via EntityFacts.
 
 ## Who does what now
 
