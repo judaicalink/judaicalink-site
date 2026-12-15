@@ -30,8 +30,8 @@ where it served the data pages of JudaicaLink until now.
 Over the years, the demands on the data pages grew. An entity page of JudaicaLink
 ([since 2021](/news/entity-pages-2021/)) joins the records that many sources hold about the same person, place or
 work, shows which source makes which statement, and keeps track of pages that were merged or split. The entity page
-of [Leopold Zunz](https://www.jewishstudies.de/en/judaicalink/data/html/ep/1026402), one of the founders of the
-Wissenschaft des Judentums, shown in the picture above, joins ten records from sources such as the GND, the Library
+of [Leopold Zunz](https://www.jewishstudies.de/en/judaicalink/data/html/ep/1026402), one of the founders of
+Jewish Studies (Wissenschaft des Judentums), shown in the picture above, joins ten records from sources such as the GND, the Library
 of Congress, VIAF and Wikidata. Each of these features added complexity to the configuration of Pubby, particularly
 after the move into the portal, and increasingly required adaptations of the code, which would have moved it further
 away from its purpose as a general frontend that works in a simple fashion with any SPARQL endpoint and any data. We
