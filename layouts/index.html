@@ -2,6 +2,31 @@
 <main class="row">
     <div class="col-12 col-sm-12 col-md-12 col-lg-8 col-xl-8">
 
+        {{/* Notice on the university's shutdown over the holidays; not built after 11 January 2027, and hidden
+             by the browser from then on, so that the page needs no new deploy to drop it */}}
+        {{ if (time.Now).Before (time.AsTime "2027-01-12T00:00:00+01:00") }}
+        <div class="alert alert-warning holiday-notice" role="alert" data-until="2027-01-12T00:00:00+01:00">
+            <h4 class="alert-heading"><i class="fas fa-info-circle"></i> Limited availability over the holidays</h4>
+            <p>
+                Because of ongoing security threats, Mannheim Technical University will shut down many of its
+                systems from 18 December 2026 to 10 January 2027. This may affect parts or all of what JudaicaLink
+                runs on the university's infrastructure: this website, <a href="https://mannheim.judaicalink.org/">mannheim.judaicalink.org</a>
+                and the dumps on archive.judaicalink.org. Goethe University Frankfurt will also shut down some of
+                its systems during its holiday closure from 19 December 2026 to 3 January 2027, which may affect
+                <a href="https://www.jewishstudies.de/en/judaicalink/">JudaicaLink in the portal of the FID Jewish
+                Studies</a>. If something does not work, please try again after these dates: from 4 January in
+                Frankfurt, from 11 January in Mannheim.
+            </p>
+            <p class="mb-0">We wish all our users peaceful holidays and a happy new year!</p>
+        </div>
+        <script>
+            (function () {
+                const n = document.querySelector(".holiday-notice");
+                if (n && Date.now() >= Date.parse(n.dataset.until)) n.remove();
+            })();
+        </script>
+        {{ end }}
+
         {{ $animData := resources.Get "data/title-animation.json" | fingerprint }}
         {{ $anim := resources.Get "js/title-animation.js" | resources.Minify | fingerprint }}
         <div class="title-animation title-animation-top">
