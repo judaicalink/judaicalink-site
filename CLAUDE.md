@@ -109,6 +109,12 @@ and stable JudaicaLink data; the automation was removed in `f1c007d`): build loc
 the server `bart` (ssh), document root `/home/eckert/judaicalink/`. A push to `master` does not change the live
 site.
 
+A push to `master` does update a **copy on GitHub Pages** (`.github/workflows/pages.yml`, since 2026-12-17: Hugo
+0.166.0 extended, checksum verified, custom domain `web.judaicalink.org` in the Pages settings). Visitors reach it
+only while the DNS of `web.judaicalink.org` points to GitHub (CNAME `judaicalink.github.io`), e.g. while the university
+network is closed; otherwise bart serves the site. Test the copy without DNS:
+`curl -H "Host: web.judaicalink.org" http://185.199.108.153/`.
+
 ## Assets: lokal und gefingerprintet
 
 CSS und eigenes JS liegen unter `assets/css/` und `assets/js/`, nicht unter `static/` –
